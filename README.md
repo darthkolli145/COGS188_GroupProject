@@ -1,6 +1,15 @@
-# COGS188 Project template
-Fork this repo.
+# Learning to play 11×11 Hex
 
-Once you do it is is your repo. You are free to manage the repo as you see fit, edit this README, add data files, add scripts, etc. 
+COGS 188 project. We compare a random player, shortest-path alpha-beta, Monte Carlo tree search with random rollouts, and a policy-value network trained by expert iteration.
 
-Also, you are free and encouraged to share this project after the course and to add it to your portfolio. Just be sure to fork it to your GitHub at the end of the quarter!
+Group members: Anshul Kolli, Brycen Martin, Cameron Chen.
+
+## Reproduce
+
+```bash
+pip install -r requirements.txt
+python -m pytest tests/test_hex.py
+python -m hexai.experiment
+```
+
+`python -m hexai.experiment` regenerates `results/summary.json`, the self-play datasets, `results/policy_value.pt`, and the figures under `results/figures/`. The final report is `FinalProject_YourGroupNameHere.ipynb`. A short pipeline check is `HEX_QUICK=1 python -m hexai.experiment`.
