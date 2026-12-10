@@ -11,7 +11,7 @@ from scipy.stats import binomtest
 
 from .engine import N, Board
 
-# Spread-out first moves. Each match plays every opening once for each agent as black.
+# Spread-out first moves. Each match plays every opening twice, once with each agent as black.
 OPENINGS = [
     (5, 5), (4, 5), (5, 4), (6, 5), (5, 6),
     (4, 4), (6, 6), (3, 5), (7, 5), (5, 3),
@@ -63,7 +63,8 @@ def play_match(agent_a, agent_b, n_games: int, rng, openings=None):
     moves_b = 0
     records = []
     for i in range(n_games):
-        opening = openings[i % len(openings)]
+        # Consecutive games share an opening and swap colours, so every opening is paired.
+        opening = openings[(i // 2) % len(openings)]
         a_is_black = (i % 2 == 0)
         black, white = (agent_a, agent_b) if a_is_black else (agent_b, agent_a)
         game = play_game(black, white, rng, opening=opening)

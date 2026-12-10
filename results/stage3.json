@@ -1,0 +1,2973 @@
+{
+ "alphabeta_depth": 2,
+ "openings_per_replicate": 5,
+ "replicates": 3,
+ "uct_c": {
+  "rows": [
+   {
+    "c": 0.5,
+    "wins": 5,
+    "games": 30,
+    "sec_per_move": 0.02665513184668164,
+    "replicates": [
+     0.1,
+     0.3,
+     0.1
+    ],
+    "win_rate": 0.16666666666666666,
+    "ci_low": 0.07336434240351683,
+    "ci_high": 0.33564705185680177
+   },
+   {
+    "c": 1.0,
+    "wins": 2,
+    "games": 30,
+    "sec_per_move": 0.028162213924660413,
+    "replicates": [
+     0.0,
+     0.1,
+     0.1
+    ],
+    "win_rate": 0.06666666666666667,
+    "ci_low": 0.01847663532769335,
+    "ci_high": 0.21323817721072091
+   },
+   {
+    "c": 1.4,
+    "wins": 3,
+    "games": 30,
+    "sec_per_move": 0.03029556577547605,
+    "replicates": [
+     0.1,
+     0.1,
+     0.1
+    ],
+    "win_rate": 0.1,
+    "ci_low": 0.03459925995971615,
+    "ci_high": 0.25621441315266624
+   },
+   {
+    "c": 2.0,
+    "wins": 6,
+    "games": 30,
+    "sec_per_move": 0.03341859151757599,
+    "replicates": [
+     0.3,
+     0.2,
+     0.1
+    ],
+    "win_rate": 0.2,
+    "ci_low": 0.09504978102401235,
+    "ci_high": 0.37306047381027446
+   }
+  ],
+  "chosen": 1.4,
+  "matches": [
+   {
+    "a": "UCT 200 c=0.5",
+    "b": "Alpha beta d2",
+    "games": 10,
+    "wins_a": 1,
+    "win_rate_a": 0.1,
+    "wilson_low": 0.01787574951572113,
+    "wilson_high": 0.4041563854975721,
+    "binom_p": 0.021484375,
+    "seconds_per_move_a": 0.025611356506260563,
+    "seconds_per_move_b": 0.003437708000058969,
+    "a_spec": [
+     "uct",
+     200,
+     0.5,
+     12
+    ],
+    "b_spec": [
+     "alphabeta",
+     2,
+     6
+    ],
+    "seed": 40000,
+    "seconds": 4.914984906999962,
+    "openings": [
+     [
+      3,
+      6
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      8,
+      2
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      2,
+      9
+     ]
+    ],
+    "c": 0.5,
+    "replicate": 0
+   },
+   {
+    "a": "UCT 200 c=0.5",
+    "b": "Alpha beta d2",
+    "games": 10,
+    "wins_a": 3,
+    "win_rate_a": 0.3,
+    "wilson_low": 0.10778928748621183,
+    "wilson_high": 0.6032267800204347,
+    "binom_p": 0.34375,
+    "seconds_per_move_a": 0.028026271324297587,
+    "seconds_per_move_b": 0.0037288981666400408,
+    "a_spec": [
+     "uct",
+     200,
+     0.5,
+     12
+    ],
+    "b_spec": [
+     "alphabeta",
+     2,
+     6
+    ],
+    "seed": 40098,
+    "seconds": 4.900302684999588,
+    "openings": [
+     [
+      3,
+      5
+     ],
+     [
+      3,
+      8
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      9,
+      9
+     ],
+     [
+      9,
+      0
+     ]
+    ],
+    "c": 0.5,
+    "replicate": 1
+   },
+   {
+    "a": "UCT 200 c=0.5",
+    "b": "Alpha beta d2",
+    "games": 10,
+    "wins_a": 1,
+    "win_rate_a": 0.1,
+    "wilson_low": 0.01787574951572113,
+    "wilson_high": 0.4041563854975721,
+    "binom_p": 0.021484375,
+    "seconds_per_move_a": 0.026327767709486777,
+    "seconds_per_move_b": 0.003528156901325019,
+    "a_spec": [
+     "uct",
+     200,
+     0.5,
+     12
+    ],
+    "b_spec": [
+     "alphabeta",
+     2,
+     6
+    ],
+    "seed": 40196,
+    "seconds": 4.435557771999811,
+    "openings": [
+     [
+      0,
+      7
+     ],
+     [
+      4,
+      9
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      9,
+      8
+     ],
+     [
+      5,
+      8
+     ]
+    ],
+    "c": 0.5,
+    "replicate": 2
+   },
+   {
+    "a": "UCT 200 c=1",
+    "b": "Alpha beta d2",
+    "games": 10,
+    "wins_a": 0,
+    "win_rate_a": 0.0,
+    "wilson_low": 0.0,
+    "wilson_high": 0.2775401687666166,
+    "binom_p": 0.001953125,
+    "seconds_per_move_a": 0.026551474018023907,
+    "seconds_per_move_b": 0.0032982270993521757,
+    "a_spec": [
+     "uct",
+     200,
+     1.0,
+     12
+    ],
+    "b_spec": [
+     "alphabeta",
+     2,
+     6
+    ],
+    "seed": 40003,
+    "seconds": 4.977562785999908,
+    "openings": [
+     [
+      3,
+      6
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      8,
+      2
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      2,
+      9
+     ]
+    ],
+    "c": 1.0,
+    "replicate": 0
+   },
+   {
+    "a": "UCT 200 c=1",
+    "b": "Alpha beta d2",
+    "games": 10,
+    "wins_a": 1,
+    "win_rate_a": 0.1,
+    "wilson_low": 0.01787574951572113,
+    "wilson_high": 0.4041563854975721,
+    "binom_p": 0.021484375,
+    "seconds_per_move_a": 0.028729265287391424,
+    "seconds_per_move_b": 0.0035690877921297215,
+    "a_spec": [
+     "uct",
+     200,
+     1.0,
+     12
+    ],
+    "b_spec": [
+     "alphabeta",
+     2,
+     6
+    ],
+    "seed": 40101,
+    "seconds": 5.637417310999808,
+    "openings": [
+     [
+      3,
+      5
+     ],
+     [
+      3,
+      8
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      9,
+      9
+     ],
+     [
+      9,
+      0
+     ]
+    ],
+    "c": 1.0,
+    "replicate": 1
+   },
+   {
+    "a": "UCT 200 c=1",
+    "b": "Alpha beta d2",
+    "games": 10,
+    "wins_a": 1,
+    "win_rate_a": 0.1,
+    "wilson_low": 0.01787574951572113,
+    "wilson_high": 0.4041563854975721,
+    "binom_p": 0.021484375,
+    "seconds_per_move_a": 0.02920590246856591,
+    "seconds_per_move_b": 0.0036161336201019864,
+    "a_spec": [
+     "uct",
+     200,
+     1.0,
+     12
+    ],
+    "b_spec": [
+     "alphabeta",
+     2,
+     6
+    ],
+    "seed": 40199,
+    "seconds": 5.761786963999839,
+    "openings": [
+     [
+      0,
+      7
+     ],
+     [
+      4,
+      9
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      9,
+      8
+     ],
+     [
+      5,
+      8
+     ]
+    ],
+    "c": 1.0,
+    "replicate": 2
+   },
+   {
+    "a": "UCT 200 c=1.4",
+    "b": "Alpha beta d2",
+    "games": 10,
+    "wins_a": 1,
+    "win_rate_a": 0.1,
+    "wilson_low": 0.01787574951572113,
+    "wilson_high": 0.4041563854975721,
+    "binom_p": 0.021484375,
+    "seconds_per_move_a": 0.028369488483212073,
+    "seconds_per_move_b": 0.003331723150319876,
+    "a_spec": [
+     "uct",
+     200,
+     1.4,
+     12
+    ],
+    "b_spec": [
+     "alphabeta",
+     2,
+     6
+    ],
+    "seed": 40006,
+    "seconds": 4.739794725999673,
+    "openings": [
+     [
+      3,
+      6
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      8,
+      2
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      2,
+      9
+     ]
+    ],
+    "c": 1.4,
+    "replicate": 0
+   },
+   {
+    "a": "UCT 200 c=1.4",
+    "b": "Alpha beta d2",
+    "games": 10,
+    "wins_a": 1,
+    "win_rate_a": 0.1,
+    "wilson_low": 0.01787574951572113,
+    "wilson_high": 0.4041563854975721,
+    "binom_p": 0.021484375,
+    "seconds_per_move_a": 0.031080424091440885,
+    "seconds_per_move_b": 0.003652837022321735,
+    "a_spec": [
+     "uct",
+     200,
+     1.4,
+     12
+    ],
+    "b_spec": [
+     "alphabeta",
+     2,
+     6
+    ],
+    "seed": 40104,
+    "seconds": 6.0964009079998505,
+    "openings": [
+     [
+      3,
+      5
+     ],
+     [
+      3,
+      8
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      9,
+      9
+     ],
+     [
+      9,
+      0
+     ]
+    ],
+    "c": 1.4,
+    "replicate": 1
+   },
+   {
+    "a": "UCT 200 c=1.4",
+    "b": "Alpha beta d2",
+    "games": 10,
+    "wins_a": 1,
+    "win_rate_a": 0.1,
+    "wilson_low": 0.01787574951572113,
+    "wilson_high": 0.4041563854975721,
+    "binom_p": 0.021484375,
+    "seconds_per_move_a": 0.0314367847517752,
+    "seconds_per_move_b": 0.0038148385586188444,
+    "a_spec": [
+     "uct",
+     200,
+     1.4,
+     12
+    ],
+    "b_spec": [
+     "alphabeta",
+     2,
+     6
+    ],
+    "seed": 40202,
+    "seconds": 4.988889589999417,
+    "openings": [
+     [
+      0,
+      7
+     ],
+     [
+      4,
+      9
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      9,
+      8
+     ],
+     [
+      5,
+      8
+     ]
+    ],
+    "c": 1.4,
+    "replicate": 2
+   },
+   {
+    "a": "UCT 200 c=2",
+    "b": "Alpha beta d2",
+    "games": 10,
+    "wins_a": 3,
+    "win_rate_a": 0.3,
+    "wilson_low": 0.10778928748621183,
+    "wilson_high": 0.6032267800204347,
+    "binom_p": 0.34375,
+    "seconds_per_move_a": 0.03283434266473476,
+    "seconds_per_move_b": 0.0036740897337185527,
+    "a_spec": [
+     "uct",
+     200,
+     2.0,
+     12
+    ],
+    "b_spec": [
+     "alphabeta",
+     2,
+     6
+    ],
+    "seed": 40009,
+    "seconds": 6.107144966000305,
+    "openings": [
+     [
+      3,
+      6
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      8,
+      2
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      2,
+      9
+     ]
+    ],
+    "c": 2.0,
+    "replicate": 0
+   },
+   {
+    "a": "UCT 200 c=2",
+    "b": "Alpha beta d2",
+    "games": 10,
+    "wins_a": 2,
+    "win_rate_a": 0.2,
+    "wilson_low": 0.056680947980693314,
+    "wilson_high": 0.5098431532792765,
+    "binom_p": 0.109375,
+    "seconds_per_move_a": 0.03277520045750172,
+    "seconds_per_move_b": 0.0035652581154222273,
+    "a_spec": [
+     "uct",
+     200,
+     2.0,
+     12
+    ],
+    "b_spec": [
+     "alphabeta",
+     2,
+     6
+    ],
+    "seed": 40107,
+    "seconds": 5.573905446000026,
+    "openings": [
+     [
+      3,
+      5
+     ],
+     [
+      3,
+      8
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      9,
+      9
+     ],
+     [
+      9,
+      0
+     ]
+    ],
+    "c": 2.0,
+    "replicate": 1
+   },
+   {
+    "a": "UCT 200 c=2",
+    "b": "Alpha beta d2",
+    "games": 10,
+    "wins_a": 1,
+    "win_rate_a": 0.1,
+    "wilson_low": 0.01787574951572113,
+    "wilson_high": 0.4041563854975721,
+    "binom_p": 0.021484375,
+    "seconds_per_move_a": 0.03464623143049149,
+    "seconds_per_move_b": 0.0038140973870887987,
+    "a_spec": [
+     "uct",
+     200,
+     2.0,
+     12
+    ],
+    "b_spec": [
+     "alphabeta",
+     2,
+     6
+    ],
+    "seed": 40205,
+    "seconds": 5.826159207999808,
+    "openings": [
+     [
+      0,
+      7
+     ],
+     [
+      4,
+      9
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      9,
+      8
+     ],
+     [
+      5,
+      8
+     ]
+    ],
+    "c": 2.0,
+    "replicate": 2
+   }
+  ]
+ },
+ "puct_c": {
+  "rows": [
+   {
+    "c": 0.5,
+    "wins": 14,
+    "games": 30,
+    "sec_per_move": 0.08568468867785568,
+    "replicates": [
+     0.4,
+     0.5,
+     0.5
+    ],
+    "win_rate": 0.4666666666666667,
+    "ci_low": 0.30232127224128236,
+    "ci_high": 0.6385798671847496
+   },
+   {
+    "c": 1.0,
+    "wins": 21,
+    "games": 30,
+    "sec_per_move": 0.07956700721624577,
+    "replicates": [
+     0.7,
+     0.9,
+     0.5
+    ],
+    "win_rate": 0.7,
+    "ci_low": 0.5212387898833981,
+    "ci_high": 0.8333543735604105
+   },
+   {
+    "c": 1.5,
+    "wins": 19,
+    "games": 30,
+    "sec_per_move": 0.08105829785978123,
+    "replicates": [
+     0.5,
+     0.7,
+     0.7
+    ],
+    "win_rate": 0.6333333333333333,
+    "ci_low": 0.45513246433604937,
+    "ci_high": 0.7812629779598231
+   },
+   {
+    "c": 2.0,
+    "wins": 17,
+    "games": 30,
+    "sec_per_move": 0.07589396807728013,
+    "replicates": [
+     0.4,
+     0.8,
+     0.5
+    ],
+    "win_rate": 0.5666666666666667,
+    "ci_low": 0.3919700954540873,
+    "ci_high": 0.7262276256938489
+   },
+   {
+    "c": 4.0,
+    "wins": 16,
+    "games": 30,
+    "sec_per_move": 0.07722038113563791,
+    "replicates": [
+     0.5,
+     0.5,
+     0.6
+    ],
+    "win_rate": 0.5333333333333333,
+    "ci_low": 0.3614201328152505,
+    "ci_high": 0.6976787277587178
+   }
+  ],
+  "chosen": 1.5,
+  "matches": [
+   {
+    "a": "PV MCTS 32 c=0.5 [final]",
+    "b": "Alpha beta d2",
+    "games": 10,
+    "wins_a": 4,
+    "win_rate_a": 0.4,
+    "wilson_low": 0.16817758120350967,
+    "wilson_high": 0.6873304525498135,
+    "binom_p": 0.75390625,
+    "seconds_per_move_a": 0.09554469231211644,
+    "seconds_per_move_b": 0.004376802708883346,
+    "a_spec": [
+     "pv",
+     "/home/claude/darthkolli145/fixed/checkpoints/final.pt",
+     32,
+     0.5
+    ],
+    "b_spec": [
+     "alphabeta",
+     2,
+     6
+    ],
+    "seed": 40000,
+    "seconds": 15.852510077000261,
+    "openings": [
+     [
+      3,
+      6
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      8,
+      2
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      2,
+      9
+     ]
+    ],
+    "c": 0.5,
+    "replicate": 0
+   },
+   {
+    "a": "PV MCTS 32 c=0.5 [final]",
+    "b": "Alpha beta d2",
+    "games": 10,
+    "wins_a": 5,
+    "win_rate_a": 0.5,
+    "wilson_low": 0.23658959361548731,
+    "wilson_high": 0.7634104063845126,
+    "binom_p": 1.0,
+    "seconds_per_move_a": 0.08462623542333407,
+    "seconds_per_move_b": 0.004118188116566436,
+    "a_spec": [
+     "pv",
+     "/home/claude/darthkolli145/fixed/checkpoints/final.pt",
+     32,
+     0.5
+    ],
+    "b_spec": [
+     "alphabeta",
+     2,
+     6
+    ],
+    "seed": 40098,
+    "seconds": 14.696679178999148,
+    "openings": [
+     [
+      3,
+      5
+     ],
+     [
+      3,
+      8
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      9,
+      9
+     ],
+     [
+      9,
+      0
+     ]
+    ],
+    "c": 0.5,
+    "replicate": 1
+   },
+   {
+    "a": "PV MCTS 32 c=0.5 [final]",
+    "b": "Alpha beta d2",
+    "games": 10,
+    "wins_a": 5,
+    "win_rate_a": 0.5,
+    "wilson_low": 0.23658959361548731,
+    "wilson_high": 0.7634104063845126,
+    "binom_p": 1.0,
+    "seconds_per_move_a": 0.07688313829811654,
+    "seconds_per_move_b": 0.0037126018696032378,
+    "a_spec": [
+     "pv",
+     "/home/claude/darthkolli145/fixed/checkpoints/final.pt",
+     32,
+     0.5
+    ],
+    "b_spec": [
+     "alphabeta",
+     2,
+     6
+    ],
+    "seed": 40196,
+    "seconds": 12.980513337000048,
+    "openings": [
+     [
+      0,
+      7
+     ],
+     [
+      4,
+      9
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      9,
+      8
+     ],
+     [
+      5,
+      8
+     ]
+    ],
+    "c": 0.5,
+    "replicate": 2
+   },
+   {
+    "a": "PV MCTS 32 c=1 [final]",
+    "b": "Alpha beta d2",
+    "games": 10,
+    "wins_a": 7,
+    "win_rate_a": 0.7,
+    "wilson_low": 0.39677321997956516,
+    "wilson_high": 0.892210712513788,
+    "binom_p": 0.34375,
+    "seconds_per_move_a": 0.0831868649225953,
+    "seconds_per_move_b": 0.003943373078303022,
+    "a_spec": [
+     "pv",
+     "/home/claude/darthkolli145/fixed/checkpoints/final.pt",
+     32,
+     1.0
+    ],
+    "b_spec": [
+     "alphabeta",
+     2,
+     6
+    ],
+    "seed": 40003,
+    "seconds": 14.635447996999574,
+    "openings": [
+     [
+      3,
+      6
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      8,
+      2
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      2,
+      9
+     ]
+    ],
+    "c": 1.0,
+    "replicate": 0
+   },
+   {
+    "a": "PV MCTS 32 c=1 [final]",
+    "b": "Alpha beta d2",
+    "games": 10,
+    "wins_a": 9,
+    "win_rate_a": 0.9,
+    "wilson_low": 0.5958436145024278,
+    "wilson_high": 0.9821242504842788,
+    "binom_p": 0.021484375,
+    "seconds_per_move_a": 0.08075762290000707,
+    "seconds_per_move_b": 0.004156307507340738,
+    "a_spec": [
+     "pv",
+     "/home/claude/darthkolli145/fixed/checkpoints/final.pt",
+     32,
+     1.0
+    ],
+    "b_spec": [
+     "alphabeta",
+     2,
+     6
+    ],
+    "seed": 40101,
+    "seconds": 11.875696250000146,
+    "openings": [
+     [
+      3,
+      5
+     ],
+     [
+      3,
+      8
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      9,
+      9
+     ],
+     [
+      9,
+      0
+     ]
+    ],
+    "c": 1.0,
+    "replicate": 1
+   },
+   {
+    "a": "PV MCTS 32 c=1 [final]",
+    "b": "Alpha beta d2",
+    "games": 10,
+    "wins_a": 5,
+    "win_rate_a": 0.5,
+    "wilson_low": 0.23658959361548731,
+    "wilson_high": 0.7634104063845126,
+    "binom_p": 1.0,
+    "seconds_per_move_a": 0.07475653382613492,
+    "seconds_per_move_b": 0.0036990713097259727,
+    "a_spec": [
+     "pv",
+     "/home/claude/darthkolli145/fixed/checkpoints/final.pt",
+     32,
+     1.0
+    ],
+    "b_spec": [
+     "alphabeta",
+     2,
+     6
+    ],
+    "seed": 40199,
+    "seconds": 14.440731333999793,
+    "openings": [
+     [
+      0,
+      7
+     ],
+     [
+      4,
+      9
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      9,
+      8
+     ],
+     [
+      5,
+      8
+     ]
+    ],
+    "c": 1.0,
+    "replicate": 2
+   },
+   {
+    "a": "PV MCTS 32 c=1.5 [final]",
+    "b": "Alpha beta d2",
+    "games": 10,
+    "wins_a": 5,
+    "win_rate_a": 0.5,
+    "wilson_low": 0.23658959361548731,
+    "wilson_high": 0.7634104063845126,
+    "binom_p": 1.0,
+    "seconds_per_move_a": 0.07592214662421025,
+    "seconds_per_move_b": 0.0037415355973158303,
+    "a_spec": [
+     "pv",
+     "/home/claude/darthkolli145/fixed/checkpoints/final.pt",
+     32,
+     1.5
+    ],
+    "b_spec": [
+     "alphabeta",
+     2,
+     6
+    ],
+    "seed": 40006,
+    "seconds": 11.874329754999962,
+    "openings": [
+     [
+      3,
+      6
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      8,
+      2
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      2,
+      9
+     ]
+    ],
+    "c": 1.5,
+    "replicate": 0
+   },
+   {
+    "a": "PV MCTS 32 c=1.5 [final]",
+    "b": "Alpha beta d2",
+    "games": 10,
+    "wins_a": 7,
+    "win_rate_a": 0.7,
+    "wilson_low": 0.39677321997956516,
+    "wilson_high": 0.892210712513788,
+    "binom_p": 0.34375,
+    "seconds_per_move_a": 0.08095600047252967,
+    "seconds_per_move_b": 0.0037777365055616328,
+    "a_spec": [
+     "pv",
+     "/home/claude/darthkolli145/fixed/checkpoints/final.pt",
+     32,
+     1.5
+    ],
+    "b_spec": [
+     "alphabeta",
+     2,
+     6
+    ],
+    "seed": 40104,
+    "seconds": 15.419586998999876,
+    "openings": [
+     [
+      3,
+      5
+     ],
+     [
+      3,
+      8
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      9,
+      9
+     ],
+     [
+      9,
+      0
+     ]
+    ],
+    "c": 1.5,
+    "replicate": 1
+   },
+   {
+    "a": "PV MCTS 32 c=1.5 [final]",
+    "b": "Alpha beta d2",
+    "games": 10,
+    "wins_a": 7,
+    "win_rate_a": 0.7,
+    "wilson_low": 0.39677321997956516,
+    "wilson_high": 0.892210712513788,
+    "binom_p": 0.34375,
+    "seconds_per_move_a": 0.08629674648260376,
+    "seconds_per_move_b": 0.004301929958830228,
+    "a_spec": [
+     "pv",
+     "/home/claude/darthkolli145/fixed/checkpoints/final.pt",
+     32,
+     1.5
+    ],
+    "b_spec": [
+     "alphabeta",
+     2,
+     6
+    ],
+    "seed": 40202,
+    "seconds": 15.579774850999456,
+    "openings": [
+     [
+      0,
+      7
+     ],
+     [
+      4,
+      9
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      9,
+      8
+     ],
+     [
+      5,
+      8
+     ]
+    ],
+    "c": 1.5,
+    "replicate": 2
+   },
+   {
+    "a": "PV MCTS 32 c=2 [final]",
+    "b": "Alpha beta d2",
+    "games": 10,
+    "wins_a": 4,
+    "win_rate_a": 0.4,
+    "wilson_low": 0.16817758120350967,
+    "wilson_high": 0.6873304525498135,
+    "binom_p": 0.75390625,
+    "seconds_per_move_a": 0.07739782381881222,
+    "seconds_per_move_b": 0.0035760759599664503,
+    "a_spec": [
+     "pv",
+     "/home/claude/darthkolli145/fixed/checkpoints/final.pt",
+     32,
+     2.0
+    ],
+    "b_spec": [
+     "alphabeta",
+     2,
+     6
+    ],
+    "seed": 40009,
+    "seconds": 12.073327643000084,
+    "openings": [
+     [
+      3,
+      6
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      8,
+      2
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      2,
+      9
+     ]
+    ],
+    "c": 2.0,
+    "replicate": 0
+   },
+   {
+    "a": "PV MCTS 32 c=2 [final]",
+    "b": "Alpha beta d2",
+    "games": 10,
+    "wins_a": 8,
+    "win_rate_a": 0.8,
+    "wilson_low": 0.49015684672072335,
+    "wilson_high": 0.9433190520193067,
+    "binom_p": 0.109375,
+    "seconds_per_move_a": 0.07321187189653725,
+    "seconds_per_move_b": 0.0038296112112848404,
+    "a_spec": [
+     "pv",
+     "/home/claude/darthkolli145/fixed/checkpoints/final.pt",
+     32,
+     2.0
+    ],
+    "b_spec": [
+     "alphabeta",
+     2,
+     6
+    ],
+    "seed": 40107,
+    "seconds": 11.163632540000435,
+    "openings": [
+     [
+      3,
+      5
+     ],
+     [
+      3,
+      8
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      9,
+      9
+     ],
+     [
+      9,
+      0
+     ]
+    ],
+    "c": 2.0,
+    "replicate": 1
+   },
+   {
+    "a": "PV MCTS 32 c=2 [final]",
+    "b": "Alpha beta d2",
+    "games": 10,
+    "wins_a": 5,
+    "win_rate_a": 0.5,
+    "wilson_low": 0.23658959361548731,
+    "wilson_high": 0.7634104063845126,
+    "binom_p": 1.0,
+    "seconds_per_move_a": 0.07707220851649094,
+    "seconds_per_move_b": 0.0037487424450483846,
+    "a_spec": [
+     "pv",
+     "/home/claude/darthkolli145/fixed/checkpoints/final.pt",
+     32,
+     2.0
+    ],
+    "b_spec": [
+     "alphabeta",
+     2,
+     6
+    ],
+    "seed": 40205,
+    "seconds": 14.714300149000337,
+    "openings": [
+     [
+      0,
+      7
+     ],
+     [
+      4,
+      9
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      9,
+      8
+     ],
+     [
+      5,
+      8
+     ]
+    ],
+    "c": 2.0,
+    "replicate": 2
+   },
+   {
+    "a": "PV MCTS 32 c=4 [final]",
+    "b": "Alpha beta d2",
+    "games": 10,
+    "wins_a": 5,
+    "win_rate_a": 0.5,
+    "wilson_low": 0.23658959361548731,
+    "wilson_high": 0.7634104063845126,
+    "binom_p": 1.0,
+    "seconds_per_move_a": 0.07677162717451003,
+    "seconds_per_move_b": 0.0037078317315333317,
+    "a_spec": [
+     "pv",
+     "/home/claude/darthkolli145/fixed/checkpoints/final.pt",
+     32,
+     4.0
+    ],
+    "b_spec": [
+     "alphabeta",
+     2,
+     6
+    ],
+    "seed": 40012,
+    "seconds": 11.996032204000585,
+    "openings": [
+     [
+      3,
+      6
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      8,
+      2
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      2,
+      9
+     ]
+    ],
+    "c": 4.0,
+    "replicate": 0
+   },
+   {
+    "a": "PV MCTS 32 c=4 [final]",
+    "b": "Alpha beta d2",
+    "games": 10,
+    "wins_a": 5,
+    "win_rate_a": 0.5,
+    "wilson_low": 0.23658959361548731,
+    "wilson_high": 0.7634104063845126,
+    "binom_p": 1.0,
+    "seconds_per_move_a": 0.07646889183014531,
+    "seconds_per_move_b": 0.0036524360629409326,
+    "a_spec": [
+     "pv",
+     "/home/claude/darthkolli145/fixed/checkpoints/final.pt",
+     32,
+     4.0
+    ],
+    "b_spec": [
+     "alphabeta",
+     2,
+     6
+    ],
+    "seed": 40110,
+    "seconds": 12.743989486999453,
+    "openings": [
+     [
+      3,
+      5
+     ],
+     [
+      3,
+      8
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      9,
+      9
+     ],
+     [
+      9,
+      0
+     ]
+    ],
+    "c": 4.0,
+    "replicate": 1
+   },
+   {
+    "a": "PV MCTS 32 c=4 [final]",
+    "b": "Alpha beta d2",
+    "games": 10,
+    "wins_a": 6,
+    "win_rate_a": 0.6,
+    "wilson_low": 0.3126695474501864,
+    "wilson_high": 0.8318224187964902,
+    "binom_p": 0.75390625,
+    "seconds_per_move_a": 0.07842062440225839,
+    "seconds_per_move_b": 0.0036706545673685347,
+    "a_spec": [
+     "pv",
+     "/home/claude/darthkolli145/fixed/checkpoints/final.pt",
+     32,
+     4.0
+    ],
+    "b_spec": [
+     "alphabeta",
+     2,
+     6
+    ],
+    "seed": 40208,
+    "seconds": 14.695590772999822,
+    "openings": [
+     [
+      0,
+      7
+     ],
+     [
+      4,
+      9
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      9,
+      8
+     ],
+     [
+      5,
+      8
+     ]
+    ],
+    "c": 4.0,
+    "replicate": 2
+   }
+  ]
+ },
+ "uct_sims": {
+  "rows": [
+   {
+    "sims": 50,
+    "wins": 1,
+    "games": 30,
+    "sec_per_move": 0.007744715945095311,
+    "replicates": [
+     0.0,
+     0.1,
+     0.0
+    ],
+    "win_rate": 0.03333333333333333,
+    "ci_low": 0.0059084379948573795,
+    "ci_high": 0.16670751396958874
+   },
+   {
+    "sims": 100,
+    "wins": 4,
+    "games": 30,
+    "sec_per_move": 0.009474964935312217,
+    "replicates": [
+     0.0,
+     0.2,
+     0.2
+    ],
+    "win_rate": 0.13333333333333333,
+    "ci_low": 0.05309569424218104,
+    "ci_high": 0.2968168394441695
+   },
+   {
+    "sims": 200,
+    "wins": 3,
+    "games": 30,
+    "sec_per_move": 0.026607730402006174,
+    "replicates": [
+     0.1,
+     0.1,
+     0.1
+    ],
+    "win_rate": 0.1,
+    "ci_low": 0.03459925995971615,
+    "ci_high": 0.25621441315266624
+   },
+   {
+    "sims": 400,
+    "wins": 10,
+    "games": 30,
+    "sec_per_move": 0.05943286761691249,
+    "replicates": [
+     0.5,
+     0.3,
+     0.2
+    ],
+    "win_rate": 0.3333333333333333,
+    "ci_low": 0.19230295526846194,
+    "ci_high": 0.5122027418616973
+   }
+  ],
+  "chosen": 100,
+  "matches": [
+   {
+    "a": "UCT 50 c=1.4",
+    "b": "Alpha beta d2",
+    "games": 10,
+    "wins_a": 0,
+    "win_rate_a": 0.0,
+    "wilson_low": 0.0,
+    "wilson_high": 0.2775401687666166,
+    "binom_p": 0.001953125,
+    "seconds_per_move_a": 0.008860901277806815,
+    "seconds_per_move_b": 0.00418526980157707,
+    "a_spec": [
+     "uct",
+     50,
+     1.4,
+     12
+    ],
+    "b_spec": [
+     "alphabeta",
+     2,
+     6
+    ],
+    "seed": 40000,
+    "seconds": 1.6677435519995925,
+    "openings": [
+     [
+      3,
+      6
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      8,
+      2
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      2,
+      9
+     ]
+    ],
+    "sims": 50,
+    "replicate": 0
+   },
+   {
+    "a": "UCT 50 c=1.4",
+    "b": "Alpha beta d2",
+    "games": 10,
+    "wins_a": 1,
+    "win_rate_a": 0.1,
+    "wilson_low": 0.01787574951572113,
+    "wilson_high": 0.4041563854975721,
+    "binom_p": 0.021484375,
+    "seconds_per_move_a": 0.007668601631554968,
+    "seconds_per_move_b": 0.003671776978060827,
+    "a_spec": [
+     "uct",
+     50,
+     1.4,
+     12
+    ],
+    "b_spec": [
+     "alphabeta",
+     2,
+     6
+    ],
+    "seed": 40098,
+    "seconds": 1.525589908999791,
+    "openings": [
+     [
+      3,
+      5
+     ],
+     [
+      3,
+      8
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      9,
+      9
+     ],
+     [
+      9,
+      0
+     ]
+    ],
+    "sims": 50,
+    "replicate": 1
+   },
+   {
+    "a": "UCT 50 c=1.4",
+    "b": "Alpha beta d2",
+    "games": 10,
+    "wins_a": 0,
+    "win_rate_a": 0.0,
+    "wilson_low": 0.0,
+    "wilson_high": 0.2775401687666166,
+    "binom_p": 0.001953125,
+    "seconds_per_move_a": 0.006704644925924152,
+    "seconds_per_move_b": 0.0032147243357030673,
+    "a_spec": [
+     "uct",
+     50,
+     1.4,
+     12
+    ],
+    "b_spec": [
+     "alphabeta",
+     2,
+     6
+    ],
+    "seed": 40196,
+    "seconds": 1.3578476099992258,
+    "openings": [
+     [
+      0,
+      7
+     ],
+     [
+      4,
+      9
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      9,
+      8
+     ],
+     [
+      5,
+      8
+     ]
+    ],
+    "sims": 50,
+    "replicate": 2
+   },
+   {
+    "a": "UCT 100 c=1.4",
+    "b": "Alpha beta d2",
+    "games": 10,
+    "wins_a": 0,
+    "win_rate_a": 0.0,
+    "wilson_low": 0.0,
+    "wilson_high": 0.2775401687666166,
+    "binom_p": 0.001953125,
+    "seconds_per_move_a": 0.009114673496714992,
+    "seconds_per_move_b": 0.002950742891016489,
+    "a_spec": [
+     "uct",
+     100,
+     1.4,
+     12
+    ],
+    "b_spec": [
+     "alphabeta",
+     2,
+     6
+    ],
+    "seed": 40003,
+    "seconds": 1.8390999449993615,
+    "openings": [
+     [
+      3,
+      6
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      8,
+      2
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      2,
+      9
+     ]
+    ],
+    "sims": 100,
+    "replicate": 0
+   },
+   {
+    "a": "UCT 100 c=1.4",
+    "b": "Alpha beta d2",
+    "games": 10,
+    "wins_a": 2,
+    "win_rate_a": 0.2,
+    "wilson_low": 0.056680947980693314,
+    "wilson_high": 0.5098431532792765,
+    "binom_p": 0.109375,
+    "seconds_per_move_a": 0.010360689280799942,
+    "seconds_per_move_b": 0.003349003758393148,
+    "a_spec": [
+     "uct",
+     100,
+     1.4,
+     12
+    ],
+    "b_spec": [
+     "alphabeta",
+     2,
+     6
+    ],
+    "seed": 40101,
+    "seconds": 2.01448500800052,
+    "openings": [
+     [
+      3,
+      5
+     ],
+     [
+      3,
+      8
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      9,
+      9
+     ],
+     [
+      9,
+      0
+     ]
+    ],
+    "sims": 100,
+    "replicate": 1
+   },
+   {
+    "a": "UCT 100 c=1.4",
+    "b": "Alpha beta d2",
+    "games": 10,
+    "wins_a": 2,
+    "win_rate_a": 0.2,
+    "wilson_low": 0.056680947980693314,
+    "wilson_high": 0.5098431532792765,
+    "binom_p": 0.109375,
+    "seconds_per_move_a": 0.008949532028421718,
+    "seconds_per_move_b": 0.002895018363106224,
+    "a_spec": [
+     "uct",
+     100,
+     1.4,
+     12
+    ],
+    "b_spec": [
+     "alphabeta",
+     2,
+     6
+    ],
+    "seed": 40199,
+    "seconds": 2.0957942360000743,
+    "openings": [
+     [
+      0,
+      7
+     ],
+     [
+      4,
+      9
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      9,
+      8
+     ],
+     [
+      5,
+      8
+     ]
+    ],
+    "sims": 100,
+    "replicate": 2
+   },
+   {
+    "a": "UCT 200 c=1.4",
+    "b": "Alpha beta d2",
+    "games": 10,
+    "wins_a": 1,
+    "win_rate_a": 0.1,
+    "wilson_low": 0.01787574951572113,
+    "wilson_high": 0.4041563854975721,
+    "binom_p": 0.021484375,
+    "seconds_per_move_a": 0.02707872910740961,
+    "seconds_per_move_b": 0.003202111745106783,
+    "a_spec": [
+     "uct",
+     200,
+     1.4,
+     12
+    ],
+    "b_spec": [
+     "alphabeta",
+     2,
+     6
+    ],
+    "seed": 40006,
+    "seconds": 4.527102439999908,
+    "openings": [
+     [
+      3,
+      6
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      8,
+      2
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      2,
+      9
+     ]
+    ],
+    "sims": 200,
+    "replicate": 0
+   },
+   {
+    "a": "UCT 200 c=1.4",
+    "b": "Alpha beta d2",
+    "games": 10,
+    "wins_a": 1,
+    "win_rate_a": 0.1,
+    "wilson_low": 0.01787574951572113,
+    "wilson_high": 0.4041563854975721,
+    "binom_p": 0.021484375,
+    "seconds_per_move_a": 0.02524908950286252,
+    "seconds_per_move_b": 0.0030011581731802872,
+    "a_spec": [
+     "uct",
+     200,
+     1.4,
+     12
+    ],
+    "b_spec": [
+     "alphabeta",
+     2,
+     6
+    ],
+    "seed": 40104,
+    "seconds": 4.958496938999815,
+    "openings": [
+     [
+      3,
+      5
+     ],
+     [
+      3,
+      8
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      9,
+      9
+     ],
+     [
+      9,
+      0
+     ]
+    ],
+    "sims": 200,
+    "replicate": 1
+   },
+   {
+    "a": "UCT 200 c=1.4",
+    "b": "Alpha beta d2",
+    "games": 10,
+    "wins_a": 1,
+    "win_rate_a": 0.1,
+    "wilson_low": 0.01787574951572113,
+    "wilson_high": 0.4041563854975721,
+    "binom_p": 0.021484375,
+    "seconds_per_move_a": 0.02749537259574639,
+    "seconds_per_move_b": 0.003285192841419836,
+    "a_spec": [
+     "uct",
+     200,
+     1.4,
+     12
+    ],
+    "b_spec": [
+     "alphabeta",
+     2,
+     6
+    ],
+    "seed": 40202,
+    "seconds": 4.355916307999905,
+    "openings": [
+     [
+      0,
+      7
+     ],
+     [
+      4,
+      9
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      9,
+      8
+     ],
+     [
+      5,
+      8
+     ]
+    ],
+    "sims": 200,
+    "replicate": 2
+   },
+   {
+    "a": "UCT 400 c=1.4",
+    "b": "Alpha beta d2",
+    "games": 10,
+    "wins_a": 5,
+    "win_rate_a": 0.5,
+    "wilson_low": 0.23658959361548731,
+    "wilson_high": 0.7634104063845126,
+    "binom_p": 1.0,
+    "seconds_per_move_a": 0.05825632827681903,
+    "seconds_per_move_b": 0.003374076305019918,
+    "a_spec": [
+     "uct",
+     400,
+     1.4,
+     12
+    ],
+    "b_spec": [
+     "alphabeta",
+     2,
+     6
+    ],
+    "seed": 40009,
+    "seconds": 11.12079781600005,
+    "openings": [
+     [
+      3,
+      6
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      8,
+      2
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      2,
+      9
+     ]
+    ],
+    "sims": 400,
+    "replicate": 0
+   },
+   {
+    "a": "UCT 400 c=1.4",
+    "b": "Alpha beta d2",
+    "games": 10,
+    "wins_a": 3,
+    "win_rate_a": 0.3,
+    "wilson_low": 0.10778928748621183,
+    "wilson_high": 0.6032267800204347,
+    "binom_p": 0.34375,
+    "seconds_per_move_a": 0.060178295414182806,
+    "seconds_per_move_b": 0.003468339333320254,
+    "a_spec": [
+     "uct",
+     400,
+     1.4,
+     12
+    ],
+    "b_spec": [
+     "alphabeta",
+     2,
+     6
+    ],
+    "seed": 40107,
+    "seconds": 11.00619534999987,
+    "openings": [
+     [
+      3,
+      5
+     ],
+     [
+      3,
+      8
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      9,
+      9
+     ],
+     [
+      9,
+      0
+     ]
+    ],
+    "sims": 400,
+    "replicate": 1
+   },
+   {
+    "a": "UCT 400 c=1.4",
+    "b": "Alpha beta d2",
+    "games": 10,
+    "wins_a": 2,
+    "win_rate_a": 0.2,
+    "wilson_low": 0.056680947980693314,
+    "wilson_high": 0.5098431532792765,
+    "binom_p": 0.109375,
+    "seconds_per_move_a": 0.05986397915973561,
+    "seconds_per_move_b": 0.00341215184350719,
+    "a_spec": [
+     "uct",
+     400,
+     1.4,
+     12
+    ],
+    "b_spec": [
+     "alphabeta",
+     2,
+     6
+    ],
+    "seed": 40205,
+    "seconds": 9.125035817000025,
+    "openings": [
+     [
+      0,
+      7
+     ],
+     [
+      4,
+      9
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      9,
+      8
+     ],
+     [
+      5,
+      8
+     ]
+    ],
+    "sims": 400,
+    "replicate": 2
+   }
+  ]
+ },
+ "pv_sims": {
+  "rows": [
+   {
+    "sims": 50,
+    "wins": 22,
+    "games": 30,
+    "sec_per_move": 0.11883205851607696,
+    "replicates": [
+     0.8,
+     0.9,
+     0.5
+    ],
+    "win_rate": 0.7333333333333333,
+    "ci_low": 0.5555169795568831,
+    "ci_high": 0.8581750444608938
+   },
+   {
+    "sims": 100,
+    "wins": 22,
+    "games": 30,
+    "sec_per_move": 0.23388232811696055,
+    "replicates": [
+     0.7,
+     0.8,
+     0.7
+    ],
+    "win_rate": 0.7333333333333333,
+    "ci_low": 0.5555169795568831,
+    "ci_high": 0.8581750444608938
+   },
+   {
+    "sims": 200,
+    "wins": 23,
+    "games": 30,
+    "sec_per_move": 0.4427212798820215,
+    "replicates": [
+     0.9,
+     0.8,
+     0.6
+    ],
+    "win_rate": 0.7666666666666667,
+    "ci_low": 0.5907132766967574,
+    "ci_high": 0.8820776078949878
+   },
+   {
+    "sims": 400,
+    "wins": 24,
+    "games": 30,
+    "sec_per_move": 0.9280181299774742,
+    "replicates": [
+     1.0,
+     0.8,
+     0.6
+    ],
+    "win_rate": 0.8,
+    "ci_low": 0.6269395261897256,
+    "ci_high": 0.9049502189759876
+   }
+  ],
+  "chosen": 50,
+  "matches": [
+   {
+    "a": "PV MCTS 50 c=1.5 [final]",
+    "b": "Alpha beta d2",
+    "games": 10,
+    "wins_a": 8,
+    "win_rate_a": 0.8,
+    "wilson_low": 0.49015684672072335,
+    "wilson_high": 0.9433190520193067,
+    "binom_p": 0.109375,
+    "seconds_per_move_a": 0.1205684940322704,
+    "seconds_per_move_b": 0.003687080006593054,
+    "a_spec": [
+     "pv",
+     "/home/claude/darthkolli145/fixed/checkpoints/final.pt",
+     50,
+     1.5
+    ],
+    "b_spec": [
+     "alphabeta",
+     2,
+     6
+    ],
+    "seed": 40000,
+    "seconds": 19.254086629000085,
+    "openings": [
+     [
+      3,
+      6
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      8,
+      2
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      2,
+      9
+     ]
+    ],
+    "sims": 50,
+    "replicate": 0
+   },
+   {
+    "a": "PV MCTS 50 c=1.5 [final]",
+    "b": "Alpha beta d2",
+    "games": 10,
+    "wins_a": 9,
+    "win_rate_a": 0.9,
+    "wilson_low": 0.5958436145024278,
+    "wilson_high": 0.9821242504842788,
+    "binom_p": 0.021484375,
+    "seconds_per_move_a": 0.11337111231856667,
+    "seconds_per_move_b": 0.0036581866641440925,
+    "a_spec": [
+     "pv",
+     "/home/claude/darthkolli145/fixed/checkpoints/final.pt",
+     50,
+     1.5
+    ],
+    "b_spec": [
+     "alphabeta",
+     2,
+     6
+    ],
+    "seed": 40098,
+    "seconds": 15.788304259000142,
+    "openings": [
+     [
+      3,
+      5
+     ],
+     [
+      3,
+      8
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      9,
+      9
+     ],
+     [
+      9,
+      0
+     ]
+    ],
+    "sims": 50,
+    "replicate": 1
+   },
+   {
+    "a": "PV MCTS 50 c=1.5 [final]",
+    "b": "Alpha beta d2",
+    "games": 10,
+    "wins_a": 5,
+    "win_rate_a": 0.5,
+    "wilson_low": 0.23658959361548731,
+    "wilson_high": 0.7634104063845126,
+    "binom_p": 1.0,
+    "seconds_per_move_a": 0.12255656919739379,
+    "seconds_per_move_b": 0.0037423604933876143,
+    "a_spec": [
+     "pv",
+     "/home/claude/darthkolli145/fixed/checkpoints/final.pt",
+     50,
+     1.5
+    ],
+    "b_spec": [
+     "alphabeta",
+     2,
+     6
+    ],
+    "seed": 40196,
+    "seconds": 19.20203327099989,
+    "openings": [
+     [
+      0,
+      7
+     ],
+     [
+      4,
+      9
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      9,
+      8
+     ],
+     [
+      5,
+      8
+     ]
+    ],
+    "sims": 50,
+    "replicate": 2
+   },
+   {
+    "a": "PV MCTS 100 c=1.5 [final]",
+    "b": "Alpha beta d2",
+    "games": 10,
+    "wins_a": 7,
+    "win_rate_a": 0.7,
+    "wilson_low": 0.39677321997956516,
+    "wilson_high": 0.892210712513788,
+    "binom_p": 0.34375,
+    "seconds_per_move_a": 0.2235027489613018,
+    "seconds_per_move_b": 0.0034766560260964872,
+    "a_spec": [
+     "pv",
+     "/home/claude/darthkolli145/fixed/checkpoints/final.pt",
+     100,
+     1.5
+    ],
+    "b_spec": [
+     "alphabeta",
+     2,
+     6
+    ],
+    "seed": 40003,
+    "seconds": 35.17948889899981,
+    "openings": [
+     [
+      3,
+      6
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      8,
+      2
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      2,
+      9
+     ]
+    ],
+    "sims": 100,
+    "replicate": 0
+   },
+   {
+    "a": "PV MCTS 100 c=1.5 [final]",
+    "b": "Alpha beta d2",
+    "games": 10,
+    "wins_a": 8,
+    "win_rate_a": 0.8,
+    "wilson_low": 0.49015684672072335,
+    "wilson_high": 0.9433190520193067,
+    "binom_p": 0.109375,
+    "seconds_per_move_a": 0.23991382811284265,
+    "seconds_per_move_b": 0.0035447335312568384,
+    "a_spec": [
+     "pv",
+     "/home/claude/darthkolli145/fixed/checkpoints/final.pt",
+     100,
+     1.5
+    ],
+    "b_spec": [
+     "alphabeta",
+     2,
+     6
+    ],
+    "seed": 40101,
+    "seconds": 47.469612757000505,
+    "openings": [
+     [
+      3,
+      5
+     ],
+     [
+      3,
+      8
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      9,
+      9
+     ],
+     [
+      9,
+      0
+     ]
+    ],
+    "sims": 100,
+    "replicate": 1
+   },
+   {
+    "a": "PV MCTS 100 c=1.5 [final]",
+    "b": "Alpha beta d2",
+    "games": 10,
+    "wins_a": 7,
+    "win_rate_a": 0.7,
+    "wilson_low": 0.39677321997956516,
+    "wilson_high": 0.892210712513788,
+    "binom_p": 0.34375,
+    "seconds_per_move_a": 0.23823040727673733,
+    "seconds_per_move_b": 0.0036610792611528574,
+    "a_spec": [
+     "pv",
+     "/home/claude/darthkolli145/fixed/checkpoints/final.pt",
+     100,
+     1.5
+    ],
+    "b_spec": [
+     "alphabeta",
+     2,
+     6
+    ],
+    "seed": 40199,
+    "seconds": 38.45890570499978,
+    "openings": [
+     [
+      0,
+      7
+     ],
+     [
+      4,
+      9
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      9,
+      8
+     ],
+     [
+      5,
+      8
+     ]
+    ],
+    "sims": 100,
+    "replicate": 2
+   },
+   {
+    "a": "PV MCTS 200 c=1.5 [final]",
+    "b": "Alpha beta d2",
+    "games": 10,
+    "wins_a": 9,
+    "win_rate_a": 0.9,
+    "wilson_low": 0.5958436145024278,
+    "wilson_high": 0.9821242504842788,
+    "binom_p": 0.021484375,
+    "seconds_per_move_a": 0.4375030453677438,
+    "seconds_per_move_b": 0.0034594230397331388,
+    "a_spec": [
+     "pv",
+     "/home/claude/darthkolli145/fixed/checkpoints/final.pt",
+     200,
+     1.5
+    ],
+    "b_spec": [
+     "alphabeta",
+     2,
+     6
+    ],
+    "seed": 40006,
+    "seconds": 68.34073882600023,
+    "openings": [
+     [
+      3,
+      6
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      8,
+      2
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      2,
+      9
+     ]
+    ],
+    "sims": 200,
+    "replicate": 0
+   },
+   {
+    "a": "PV MCTS 200 c=1.5 [final]",
+    "b": "Alpha beta d2",
+    "games": 10,
+    "wins_a": 8,
+    "win_rate_a": 0.8,
+    "wilson_low": 0.49015684672072335,
+    "wilson_high": 0.9433190520193067,
+    "binom_p": 0.109375,
+    "seconds_per_move_a": 0.44290917107950284,
+    "seconds_per_move_b": 0.003483095020322474,
+    "a_spec": [
+     "pv",
+     "/home/claude/darthkolli145/fixed/checkpoints/final.pt",
+     200,
+     1.5
+    ],
+    "b_spec": [
+     "alphabeta",
+     2,
+     6
+    ],
+    "seed": 40104,
+    "seconds": 67.39943855000001,
+    "openings": [
+     [
+      3,
+      5
+     ],
+     [
+      3,
+      8
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      9,
+      9
+     ],
+     [
+      9,
+      0
+     ]
+    ],
+    "sims": 200,
+    "replicate": 1
+   },
+   {
+    "a": "PV MCTS 200 c=1.5 [final]",
+    "b": "Alpha beta d2",
+    "games": 10,
+    "wins_a": 6,
+    "win_rate_a": 0.6,
+    "wilson_low": 0.3126695474501864,
+    "wilson_high": 0.8318224187964902,
+    "binom_p": 0.75390625,
+    "seconds_per_move_a": 0.4477516231988178,
+    "seconds_per_move_b": 0.0033346644646585714,
+    "a_spec": [
+     "pv",
+     "/home/claude/darthkolli145/fixed/checkpoints/final.pt",
+     200,
+     1.5
+    ],
+    "b_spec": [
+     "alphabeta",
+     2,
+     6
+    ],
+    "seed": 40202,
+    "seconds": 77.13783412500015,
+    "openings": [
+     [
+      0,
+      7
+     ],
+     [
+      4,
+      9
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      9,
+      8
+     ],
+     [
+      5,
+      8
+     ]
+    ],
+    "sims": 200,
+    "replicate": 2
+   },
+   {
+    "a": "PV MCTS 400 c=1.5 [final]",
+    "b": "Alpha beta d2",
+    "games": 10,
+    "wins_a": 10,
+    "win_rate_a": 1.0,
+    "wilson_low": 0.7224598312333834,
+    "wilson_high": 1.0,
+    "binom_p": 0.001953125,
+    "seconds_per_move_a": 0.9382929265151908,
+    "seconds_per_move_b": 0.0037549788740282057,
+    "a_spec": [
+     "pv",
+     "/home/claude/darthkolli145/fixed/checkpoints/final.pt",
+     400,
+     1.5
+    ],
+    "b_spec": [
+     "alphabeta",
+     2,
+     6
+    ],
+    "seed": 40009,
+    "seconds": 124.49452667599962,
+    "openings": [
+     [
+      3,
+      6
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      8,
+      2
+     ],
+     [
+      0,
+      2
+     ],
+     [
+      2,
+      9
+     ]
+    ],
+    "sims": 400,
+    "replicate": 0
+   },
+   {
+    "a": "PV MCTS 400 c=1.5 [final]",
+    "b": "Alpha beta d2",
+    "games": 10,
+    "wins_a": 8,
+    "win_rate_a": 0.8,
+    "wilson_low": 0.49015684672072335,
+    "wilson_high": 0.9433190520193067,
+    "binom_p": 0.109375,
+    "seconds_per_move_a": 0.9371851873046586,
+    "seconds_per_move_b": 0.0036366070878495914,
+    "a_spec": [
+     "pv",
+     "/home/claude/darthkolli145/fixed/checkpoints/final.pt",
+     400,
+     1.5
+    ],
+    "b_spec": [
+     "alphabeta",
+     2,
+     6
+    ],
+    "seed": 40107,
+    "seconds": 142.21254505099932,
+    "openings": [
+     [
+      3,
+      5
+     ],
+     [
+      3,
+      8
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      9,
+      9
+     ],
+     [
+      9,
+      0
+     ]
+    ],
+    "sims": 400,
+    "replicate": 1
+   },
+   {
+    "a": "PV MCTS 400 c=1.5 [final]",
+    "b": "Alpha beta d2",
+    "games": 10,
+    "wins_a": 6,
+    "win_rate_a": 0.6,
+    "wilson_low": 0.3126695474501864,
+    "wilson_high": 0.8318224187964902,
+    "binom_p": 0.75390625,
+    "seconds_per_move_a": 0.9085762761125734,
+    "seconds_per_move_b": 0.003509836466649479,
+    "a_spec": [
+     "pv",
+     "/home/claude/darthkolli145/fixed/checkpoints/final.pt",
+     400,
+     1.5
+    ],
+    "b_spec": [
+     "alphabeta",
+     2,
+     6
+    ],
+    "seed": 40205,
+    "seconds": 137.72666062999997,
+    "openings": [
+     [
+      0,
+      7
+     ],
+     [
+      4,
+      9
+     ],
+     [
+      1,
+      6
+     ],
+     [
+      9,
+      8
+     ],
+     [
+      5,
+      8
+     ]
+    ],
+    "sims": 400,
+    "replicate": 2
+   }
+  ]
+ },
+ "efficiency": [
+  {
+   "pv_sims": 50,
+   "ratio": 16,
+   "ratio_text": "16",
+   "matches": [
+    {
+     "a": "UCT 50 c=1.4",
+     "b": "PV MCTS 50 c=1.5 [final]",
+     "games": 16,
+     "wins_a": 1,
+     "win_rate_a": 0.0625,
+     "wilson_low": 0.01111905730833121,
+     "wilson_high": 0.2832926836802987,
+     "binom_p": 0.000518798828125,
+     "seconds_per_move_a": 0.007291701594240382,
+     "seconds_per_move_b": 0.1115406354486274,
+     "a_spec": [
+      "uct",
+      50,
+      1.4,
+      12
+     ],
+     "b_spec": [
+      "pv",
+      "/home/claude/darthkolli145/fixed/checkpoints/final.pt",
+      50,
+      1.5
+     ],
+     "seed": 50050,
+     "seconds": 25.384227950999957,
+     "openings": [
+      [
+       6,
+       3
+      ],
+      [
+       10,
+       0
+      ],
+      [
+       5,
+       7
+      ],
+      [
+       5,
+       0
+      ],
+      [
+       4,
+       2
+      ],
+      [
+       6,
+       8
+      ],
+      [
+       5,
+       8
+      ],
+      [
+       6,
+       0
+      ]
+     ],
+     "pv_sims": 50,
+     "uct_sims": 50,
+     "ratio": 1
+    },
+    {
+     "a": "UCT 200 c=1.4",
+     "b": "PV MCTS 50 c=1.5 [final]",
+     "games": 16,
+     "wins_a": 1,
+     "win_rate_a": 0.0625,
+     "wilson_low": 0.01111905730833121,
+     "wilson_high": 0.2832926836802987,
+     "binom_p": 0.000518798828125,
+     "seconds_per_move_a": 0.029024105298515165,
+     "seconds_per_move_b": 0.11426654027885136,
+     "a_spec": [
+      "uct",
+      200,
+      1.4,
+      12
+     ],
+     "b_spec": [
+      "pv",
+      "/home/claude/darthkolli145/fixed/checkpoints/final.pt",
+      50,
+      1.5
+     ],
+     "seed": 50200,
+     "seconds": 29.802992734000327,
+     "openings": [
+      [
+       6,
+       3
+      ],
+      [
+       10,
+       0
+      ],
+      [
+       5,
+       7
+      ],
+      [
+       5,
+       0
+      ],
+      [
+       4,
+       2
+      ],
+      [
+       6,
+       8
+      ],
+      [
+       5,
+       8
+      ],
+      [
+       6,
+       0
+      ]
+     ],
+     "pv_sims": 50,
+     "uct_sims": 200,
+     "ratio": 4
+    },
+    {
+     "a": "UCT 800 c=1.4",
+     "b": "PV MCTS 50 c=1.5 [final]",
+     "games": 16,
+     "wins_a": 10,
+     "win_rate_a": 0.625,
+     "wilson_low": 0.3864064709793481,
+     "wilson_high": 0.815190174452472,
+     "binom_p": 0.454498291015625,
+     "seconds_per_move_a": 0.10078815975255478,
+     "seconds_per_move_b": 0.11674467347750493,
+     "a_spec": [
+      "uct",
+      800,
+      1.4,
+      12
+     ],
+     "b_spec": [
+      "pv",
+      "/home/claude/darthkolli145/fixed/checkpoints/final.pt",
+      50,
+      1.5
+     ],
+     "seed": 50800,
+     "seconds": 63.22116919600012,
+     "openings": [
+      [
+       6,
+       3
+      ],
+      [
+       10,
+       0
+      ],
+      [
+       5,
+       7
+      ],
+      [
+       5,
+       0
+      ],
+      [
+       4,
+       2
+      ],
+      [
+       6,
+       8
+      ],
+      [
+       5,
+       8
+      ],
+      [
+       6,
+       0
+      ]
+     ],
+     "pv_sims": 50,
+     "uct_sims": 800,
+     "ratio": 16
+    }
+   ]
+  }
+ ],
+ "rules": {
+  "constant": "highest pooled win rate, but the default is kept when the two intervals overlap",
+  "sims": "fewest simulations whose interval overlaps the interval of the best budget"
+ },
+ "seconds": 637.4
+}

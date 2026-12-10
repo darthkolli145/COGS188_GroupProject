@@ -1,258 +1,565 @@
 {
-  "why_3000": "The proposal's 3,000 games was a size target, not a tuned sample size. A 3-plane board has 363 inputs. The course preferred at least 100 observations per variable, which is about 36,000 positions. At roughly 34 moves per game that is about 1,100 games, and 3,000 games was chosen to sit above that with room for a held-out split.",
-  "scale": [
-    {
-      "games": 45,
-      "positions": 1451,
-      "final_val_loss": 5.032597064971924,
-      "final_val_value_mse": 0.5212979316711426,
-      "final_val_policy_acc": 0.043668122270742356,
-      "vs_random": {
-        "a": "greedy-basic",
-        "b": "random",
-        "games": 24,
-        "wins_a": 24,
-        "win_rate_a": 1.0,
-        "wilson_low": 0.8620194241710247,
-        "wilson_high": 1.0,
-        "binom_p": 1.1920928955078125e-07,
-        "seconds_per_move_a": 0.00013740933307984827,
-        "seconds_per_move_b": 5.803766845997845e-06
-      },
-      "vs_alphabeta": {
-        "a": "greedy-basic",
-        "b": "alphabeta-d3-b6",
-        "games": 24,
-        "wins_a": 0,
-        "win_rate_a": 0.0,
-        "wilson_low": 0.0,
-        "wilson_high": 0.13798057582897535,
-        "binom_p": 1.1920928955078125e-07,
-        "seconds_per_move_a": 0.00021030457581551685,
-        "seconds_per_move_b": 0.007569282641487911
-      }
-    },
-    {
-      "games": 90,
-      "positions": 2874,
-      "final_val_loss": 5.632690787315369,
-      "final_val_value_mse": 1.3261560201644897,
-      "final_val_policy_acc": 0.09555555555555556,
-      "vs_random": {
-        "a": "greedy-basic",
-        "b": "random",
-        "games": 24,
-        "wins_a": 24,
-        "win_rate_a": 1.0,
-        "wilson_low": 0.8620194241710247,
-        "wilson_high": 1.0,
-        "binom_p": 1.1920928955078125e-07,
-        "seconds_per_move_a": 0.00012886816853263083,
-        "seconds_per_move_b": 5.738391809321883e-06
-      },
-      "vs_alphabeta": {
-        "a": "greedy-basic",
-        "b": "alphabeta-d3-b6",
-        "games": 24,
-        "wins_a": 4,
-        "win_rate_a": 0.16666666666666666,
-        "wilson_low": 0.06678568000728924,
-        "wilson_high": 0.3585347038786943,
-        "binom_p": 0.001543879508972168,
-        "seconds_per_move_a": 0.00023015418224982083,
-        "seconds_per_move_b": 0.007682275421784196
-      }
-    },
-    {
-      "games": 180,
-      "positions": 5834,
-      "final_val_loss": 5.21173882484436,
-      "final_val_value_mse": 1.0325849056243896,
-      "final_val_policy_acc": 0.12702078521939955,
-      "vs_random": {
-        "a": "greedy-basic",
-        "b": "random",
-        "games": 24,
-        "wins_a": 24,
-        "win_rate_a": 1.0,
-        "wilson_low": 0.8620194241710247,
-        "wilson_high": 1.0,
-        "binom_p": 1.1920928955078125e-07,
-        "seconds_per_move_a": 0.00013318416261110842,
-        "seconds_per_move_b": 5.837692530330424e-06
-      },
-      "vs_alphabeta": {
-        "a": "greedy-basic",
-        "b": "alphabeta-d3-b6",
-        "games": 24,
-        "wins_a": 6,
-        "win_rate_a": 0.25,
-        "wilson_low": 0.1199920347934233,
-        "wilson_high": 0.4489982531210644,
-        "binom_p": 0.022655844688415527,
-        "seconds_per_move_a": 0.0002264161732801724,
-        "seconds_per_move_b": 0.007316310144864669
-      }
-    },
-    {
-      "games": 360,
-      "positions": 11743,
-      "final_val_loss": 5.1417659521102905,
-      "final_val_value_mse": 0.9689091444015503,
-      "final_val_policy_acc": 0.10749564206856478,
-      "vs_random": {
-        "a": "greedy-basic",
-        "b": "random",
-        "games": 24,
-        "wins_a": 24,
-        "win_rate_a": 1.0,
-        "wilson_low": 0.8620194241710247,
-        "wilson_high": 1.0,
-        "binom_p": 1.1920928955078125e-07,
-        "seconds_per_move_a": 0.00014655563155877222,
-        "seconds_per_move_b": 6.259594329094398e-06
-      },
-      "vs_alphabeta": {
-        "a": "greedy-basic",
-        "b": "alphabeta-d3-b6",
-        "games": 24,
-        "wins_a": 10,
-        "win_rate_a": 0.4166666666666667,
-        "wilson_low": 0.24467347246538232,
-        "wilson_high": 0.6116566235061137,
-        "binom_p": 0.5412561893463135,
-        "seconds_per_move_a": 0.0002513349051878322,
-        "seconds_per_move_b": 0.008084891168504898
-      }
-    },
-    {
-      "games": 720,
-      "positions": 23124,
-      "final_val_loss": 5.051013827323914,
-      "final_val_value_mse": 0.9505342245101929,
-      "final_val_policy_acc": 0.1334120425029516,
-      "vs_random": {
-        "a": "greedy-basic",
-        "b": "random",
-        "games": 24,
-        "wins_a": 24,
-        "win_rate_a": 1.0,
-        "wilson_low": 0.8620194241710247,
-        "wilson_high": 1.0,
-        "binom_p": 1.1920928955078125e-07,
-        "seconds_per_move_a": 0.0001650590113995625,
-        "seconds_per_move_b": 5.860795176381038e-06
-      },
-      "vs_alphabeta": {
-        "a": "greedy-basic",
-        "b": "alphabeta-d3-b6",
-        "games": 24,
-        "wins_a": 14,
-        "win_rate_a": 0.5833333333333334,
-        "wilson_low": 0.3883433764938864,
-        "wilson_high": 0.7553265275346177,
-        "binom_p": 0.5412561893463135,
-        "seconds_per_move_a": 0.0002928993540638235,
-        "seconds_per_move_b": 0.00781430350966821
-      }
-    }
-  ],
-  "scale_epochs": 12,
-  "scale_pool_games": 720,
-  "calibration": [
-    {
-      "kind": "pv",
-      "sims": 16,
-      "seconds_per_move": 0.0016615900397538303,
-      "wins": 7,
-      "games": 8
-    },
-    {
-      "kind": "pv",
-      "sims": 32,
-      "seconds_per_move": 0.003983970189588298,
-      "wins": 8,
-      "games": 8
-    },
-    {
-      "kind": "pv",
-      "sims": 64,
-      "seconds_per_move": 0.007315431034055956,
-      "wins": 6,
-      "games": 8
-    },
-    {
-      "kind": "uct",
-      "sims": 32,
-      "seconds_per_move": 0.0007611395276533577,
-      "wins": 4,
-      "games": 8
-    },
-    {
-      "kind": "uct",
-      "sims": 64,
-      "seconds_per_move": 0.0009709485167453143,
-      "wins": 1,
-      "games": 8
-    },
-    {
-      "kind": "uct",
-      "sims": 128,
-      "seconds_per_move": 0.0018635345038400261,
-      "wins": 5,
-      "games": 8
-    },
-    {
-      "kind": "uct",
-      "sims": 256,
-      "seconds_per_move": 0.004113910098497469,
-      "wins": 4,
-      "games": 8
-    }
-  ],
-  "equal_time": {
-    "a": "pv-s32-c1.5-basic",
-    "b": "uct-s256-c1.4-w12",
-    "games": 24,
-    "wins_a": 20,
-    "win_rate_a": 0.8333333333333334,
-    "wilson_low": 0.6414652961213058,
-    "wilson_high": 0.9332143199927109,
-    "binom_p": 0.001543879508972168,
-    "seconds_per_move_a": 0.0043254642040510966,
-    "seconds_per_move_b": 0.006024974107790245,
-    "pv_sims": 32,
-    "uct_sims": 256,
-    "pv_ms": 3.983970189588298,
-    "uct_ms": 4.113910098497469
+ "arch": "res-4x64",
+ "mode": "basic",
+ "lr": 0.001,
+ "epochs": 4,
+ "steps_per_epoch": 120,
+ "rows": [
+  {
+   "games": 188,
+   "positions": 5595,
+   "best": {
+    "epoch": 4,
+    "train_loss": 3.9905818869945486,
+    "val_loss": 4.652055859565735,
+    "val_value_mse": 0.8004873991012573,
+    "val_policy_nll": 3.8515684604644775,
+    "val_policy_acc": 0.05896510228640193,
+    "best_so_far": true
+   },
+   "vs_random": {
+    "a": "Greedy [size_188]",
+    "b": "Random",
+    "games": 30,
+    "wins_a": 13,
+    "win_rate_a": 0.43333333333333335,
+    "wilson_low": 0.2737723743061511,
+    "wilson_high": 0.6080299045459127,
+    "binom_p": 0.5846647117286922,
+    "seconds_per_move_a": 0.0020423396901730574,
+    "seconds_per_move_b": 2.493963085860424e-05,
+    "a_spec": [
+     "greedy",
+     "/home/claude/darthkolli145/fixed/checkpoints/size_188.pt"
+    ],
+    "b_spec": [
+     "random"
+    ],
+    "seed": 91188,
+    "seconds": 3.0997690829999556,
+    "openings": [
+     [
+      4,
+      8
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      10,
+      1
+     ],
+     [
+      6,
+      5
+     ],
+     [
+      10,
+      10
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      10,
+      7
+     ],
+     [
+      6,
+      3
+     ],
+     [
+      8,
+      2
+     ],
+     [
+      5,
+      1
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      7,
+      7
+     ],
+     [
+      0,
+      10
+     ]
+    ],
+    "vs": "random",
+    "train_games": 188
+   },
+   "vs_alphabeta": {
+    "a": "Greedy [size_188]",
+    "b": "Alpha beta d2",
+    "games": 30,
+    "wins_a": 0,
+    "win_rate_a": 0.0,
+    "wilson_low": 0.0,
+    "wilson_high": 0.113517091390478,
+    "binom_p": 1.862645149230957e-09,
+    "seconds_per_move_a": 0.002154718422017502,
+    "seconds_per_move_b": 0.0034580526744485613,
+    "a_spec": [
+     "greedy",
+     "/home/claude/darthkolli145/fixed/checkpoints/size_188.pt"
+    ],
+    "b_spec": [
+     "alphabeta",
+     2,
+     6
+    ],
+    "seed": 92188,
+    "seconds": 2.33906470599959,
+    "openings": [
+     [
+      4,
+      8
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      10,
+      1
+     ],
+     [
+      6,
+      5
+     ],
+     [
+      10,
+      10
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      10,
+      7
+     ],
+     [
+      6,
+      3
+     ],
+     [
+      8,
+      2
+     ],
+     [
+      5,
+      1
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      7,
+      7
+     ],
+     [
+      0,
+      10
+     ]
+    ],
+    "vs": "alphabeta",
+    "train_games": 188
+   }
   },
-  "equal_sims": [
-    {
-      "a": "pv-s32-c1.5-basic",
-      "b": "uct-s32-c1.4-w12",
-      "games": 24,
-      "wins_a": 22,
-      "win_rate_a": 0.9166666666666666,
-      "wilson_low": 0.741507847985494,
-      "wilson_high": 0.9768416721570266,
-      "binom_p": 3.5881996154785156e-05,
-      "seconds_per_move_a": 0.0036697575946741307,
-      "seconds_per_move_b": 0.0011683572898153216,
-      "sims": 32
-    },
-    {
-      "a": "pv-s64-c1.5-basic",
-      "b": "uct-s64-c1.4-w12",
-      "games": 24,
-      "wins_a": 19,
-      "win_rate_a": 0.7916666666666666,
-      "wilson_low": 0.5952915551476452,
-      "wilson_high": 0.9075531089521192,
-      "binom_p": 0.006610751152038574,
-      "seconds_per_move_a": 0.00887046304918779,
-      "seconds_per_move_b": 0.001702996353679571,
-      "sims": 64
-    }
-  ],
-  "seconds": 199.2
+  {
+   "games": 750,
+   "positions": 22571,
+   "best": {
+    "epoch": 4,
+    "train_loss": 3.719833695888519,
+    "val_loss": 3.9495298862457275,
+    "val_value_mse": 0.530886173248291,
+    "val_policy_nll": 3.4186437129974365,
+    "val_policy_acc": 0.16717233009708737,
+    "best_so_far": true
+   },
+   "vs_random": {
+    "a": "Greedy [size_750]",
+    "b": "Random",
+    "games": 30,
+    "wins_a": 30,
+    "win_rate_a": 1.0,
+    "wilson_low": 0.8864829086095221,
+    "wilson_high": 1.0,
+    "binom_p": 1.862645149230957e-09,
+    "seconds_per_move_a": 0.0017009941391239883,
+    "seconds_per_move_b": 2.2699595514025666e-05,
+    "a_spec": [
+     "greedy",
+     "/home/claude/darthkolli145/fixed/checkpoints/size_750.pt"
+    ],
+    "b_spec": [
+     "random"
+    ],
+    "seed": 91750,
+    "seconds": 0.8003276590006863,
+    "openings": [
+     [
+      4,
+      8
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      10,
+      1
+     ],
+     [
+      6,
+      5
+     ],
+     [
+      10,
+      10
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      10,
+      7
+     ],
+     [
+      6,
+      3
+     ],
+     [
+      8,
+      2
+     ],
+     [
+      5,
+      1
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      7,
+      7
+     ],
+     [
+      0,
+      10
+     ]
+    ],
+    "vs": "random",
+    "train_games": 750
+   },
+   "vs_alphabeta": {
+    "a": "Greedy [size_750]",
+    "b": "Alpha beta d2",
+    "games": 30,
+    "wins_a": 5,
+    "win_rate_a": 0.16666666666666666,
+    "wilson_low": 0.07336434240351683,
+    "wilson_high": 0.33564705185680177,
+    "binom_p": 0.0003249142318964005,
+    "seconds_per_move_a": 0.0021126742116960367,
+    "seconds_per_move_b": 0.0035327300308452673,
+    "a_spec": [
+     "greedy",
+     "/home/claude/darthkolli145/fixed/checkpoints/size_750.pt"
+    ],
+    "b_spec": [
+     "alphabeta",
+     2,
+     6
+    ],
+    "seed": 92750,
+    "seconds": 2.5518089889992552,
+    "openings": [
+     [
+      4,
+      8
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      10,
+      1
+     ],
+     [
+      6,
+      5
+     ],
+     [
+      10,
+      10
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      10,
+      7
+     ],
+     [
+      6,
+      3
+     ],
+     [
+      8,
+      2
+     ],
+     [
+      5,
+      1
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      7,
+      7
+     ],
+     [
+      0,
+      10
+     ]
+    ],
+    "vs": "alphabeta",
+    "train_games": 750
+   }
+  },
+  {
+   "games": 3000,
+   "positions": 89133,
+   "best": {
+    "epoch": 4,
+    "train_loss": 3.9012870649496714,
+    "val_loss": 4.087567865848541,
+    "val_value_mse": 0.6713696122169495,
+    "val_policy_nll": 3.416198253631592,
+    "val_policy_acc": 0.172,
+    "best_so_far": true
+   },
+   "vs_random": {
+    "a": "Greedy [size_3000]",
+    "b": "Random",
+    "games": 30,
+    "wins_a": 30,
+    "win_rate_a": 1.0,
+    "wilson_low": 0.8864829086095221,
+    "wilson_high": 1.0,
+    "binom_p": 1.862645149230957e-09,
+    "seconds_per_move_a": 0.001950003183366153,
+    "seconds_per_move_b": 2.6695951571492407e-05,
+    "a_spec": [
+     "greedy",
+     "/home/claude/darthkolli145/fixed/checkpoints/size_3000.pt"
+    ],
+    "b_spec": [
+     "random"
+    ],
+    "seed": 94000,
+    "seconds": 0.9357074059998922,
+    "openings": [
+     [
+      4,
+      8
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      10,
+      1
+     ],
+     [
+      6,
+      5
+     ],
+     [
+      10,
+      10
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      10,
+      7
+     ],
+     [
+      6,
+      3
+     ],
+     [
+      8,
+      2
+     ],
+     [
+      5,
+      1
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      7,
+      7
+     ],
+     [
+      0,
+      10
+     ]
+    ],
+    "vs": "random",
+    "train_games": 3000
+   },
+   "vs_alphabeta": {
+    "a": "Greedy [size_3000]",
+    "b": "Alpha beta d2",
+    "games": 30,
+    "wins_a": 11,
+    "win_rate_a": 0.36666666666666664,
+    "wilson_low": 0.21873702204017678,
+    "wilson_high": 0.5448675356639506,
+    "binom_p": 0.20048842206597334,
+    "seconds_per_move_a": 0.0019655133914841683,
+    "seconds_per_move_b": 0.003309360814785544,
+    "a_spec": [
+     "greedy",
+     "/home/claude/darthkolli145/fixed/checkpoints/size_3000.pt"
+    ],
+    "b_spec": [
+     "alphabeta",
+     2,
+     6
+    ],
+    "seed": 95000,
+    "seconds": 2.137174283000604,
+    "openings": [
+     [
+      4,
+      8
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      10,
+      1
+     ],
+     [
+      6,
+      5
+     ],
+     [
+      10,
+      10
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      1,
+      3
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      10,
+      7
+     ],
+     [
+      6,
+      3
+     ],
+     [
+      8,
+      2
+     ],
+     [
+      5,
+      1
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      7,
+      7
+     ],
+     [
+      0,
+      10
+     ]
+    ],
+    "vs": "alphabeta",
+    "train_games": 3000
+   }
+  }
+ ],
+ "seconds": 241.1
 }

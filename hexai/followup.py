@@ -1,169 +1,86 @@
-"""Scaling and equal-budget checks requested for the final report.
+"""How much imitation data the network needs.
 
-Writes results/followup.json. Does not replace results/summary.json.
+Retrains the chosen architecture on the first 188, 750 and 3,000
+games of the stage 1 alpha beta pool, with the same training budget, and plays each
+greedy network against the random player and against the chosen alpha beta agent.
+Each match uses 15 openings, each played once with each colour.
+
+Writes results/followup.json. Usage: python -m hexai.followup
 """
 
 from __future__ import annotations
 
 import json
+import multiprocessing as mp
+import os
 import time
 from pathlib import Path
 
 import numpy as np
 import torch
 
-from .agents import AlphaBetaAgent, GreedyNetAgent, PVMCTSAgent, RandomAgent, UCTAgent
-from .evaluate import play_match
-from .model import PolicyValueNet, channels_for, encode_board, train_net
-from .selfplay import generate_games
+from .model import build_net, encode_board, save_checkpoint, train_net
+from .runner import make_openings, run_jobs
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "results"
+CK = ROOT / "checkpoints"
+QUICK = os.environ.get("HEX_QUICK") == "1"
+SIZES = (188, 750, 3000) if not QUICK else (4, 8)
+
+_DATA = {}
 
 
 def _log(msg):
     print(f"[{time.strftime('%H:%M:%S')}] {msg}", flush=True)
 
 
-def _public(match):
-    out = dict(match)
-    out.pop("games_log", None)
-    return out
-
-
-def _encode(data, mode="basic"):
-    feats = [encode_board(board, int(player), mode) for board, player in zip(data["boards"], data["players"])]
-    return np.stack(feats).astype(np.float32)
-
-
-def _subset(data, n_games):
+def _train(args):
+    n_games, arch, mode, lr, epochs, steps = args
+    torch.set_num_threads(1)
+    data = _DATA["pool"]
     keep = data["game_id"] < n_games
-    return {key: (value[keep] if key != "lengths" else value[:n_games]) for key, value in data.items()}
-
-
-def _train_greedy(data, epochs, seed):
-    features = _encode(data, "basic")
-    torch.manual_seed(seed)
-    net = PolicyValueNet(channels_for("basic"), width=32)
-    history = train_net(
-        net, features, data["pi"], data["z"], data["game_id"],
-        lr=1e-3, epochs=epochs, batch_size=128, seed=seed,
-    )
-    net.eval()
-    return net, history
+    sub = {k: v[keep] for k, v in data.items() if k != "lengths"}
+    feats = np.stack([encode_board(b, int(p), mode) for b, p in zip(sub["boards"], sub["players"])]).astype(np.float32)
+    torch.manual_seed(0)
+    net = build_net(arch, mode)
+    hist = train_net(net, feats, sub["pi"], sub["z"], sub["game_id"], lr=lr, epochs=epochs, batch_size=128,
+                     seed=0, keep_best=True, max_steps_per_epoch=steps)
+    path = CK / f"size_{n_games}.pt"
+    save_checkpoint(net, path, arch, mode, games=n_games)
+    return {"games": n_games, "positions": int(keep.sum()), "best": min(hist, key=lambda r: r["val_loss"]),
+            "path": str(path)}
 
 
 def run():
-    OUT.mkdir(exist_ok=True)
     t0 = time.perf_counter()
-    sizes = [45, 90, 180, 360, 720]
-    epochs = 12
-    path = OUT / "scale_selfplay.npz"
-    if path.exists():
-        _log("loading scaled self-play")
-        raw = np.load(path)
-        data = {key: raw[key] for key in raw.files}
-    else:
-        _log("generating 720 alpha-beta games for the scaling curve")
-        data = generate_games(AlphaBetaAgent(depth=2, beam=6), 720, seed=11, explore=0.12)
-        np.savez_compressed(path, **{k: np.array(v) for k, v in data.items()})
-    _log(f"pool {data['game_id'].max() + 1} games, {len(data['z'])} positions")
-
-    scale_rows = []
-    for n_games in sizes:
-        _log(f"training on first {n_games} games")
-        subset = _subset(data, n_games)
-        net, history = _train_greedy(subset, epochs=epochs, seed=0)
-        versus_random = _public(play_match(GreedyNetAgent(net, "basic"), RandomAgent(), 24, np.random.default_rng(200 + n_games)))
-        versus_ab = _public(play_match(GreedyNetAgent(net, "basic"), AlphaBetaAgent(3, 6), 24, np.random.default_rng(300 + n_games)))
-        row = {
-            "games": n_games,
-            "positions": int(len(subset["z"])),
-            "final_val_loss": history[-1]["val_loss"],
-            "final_val_value_mse": history[-1]["val_value_mse"],
-            "final_val_policy_acc": history[-1]["val_policy_acc"],
-            "vs_random": versus_random,
-            "vs_alphabeta": versus_ab,
-        }
-        scale_rows.append(row)
-        _log(
-            f"  positions {row['positions']}  vs random {versus_random['wins_a']}/24"
-            f"  vs alpha-beta {versus_ab['wins_a']}/24"
-        )
-
-    _log("loading the reported network for budget matches")
-    net = PolicyValueNet(channels_for("basic"), width=32)
-    net.load_state_dict(torch.load(OUT / "policy_value.pt", map_location="cpu"))
-    net.eval()
-
-    def time_at(kind, sims, games=8):
-        if kind == "pv":
-            agent = PVMCTSAgent(net, "basic", sims=sims, c_puct=1.5)
-        else:
-            agent = UCTAgent(sims=sims, c=1.4, width=12)
-        match = play_match(agent, RandomAgent(), games, np.random.default_rng(400 + sims + (0 if kind == "pv" else 50)))
-        row = {"kind": kind, "sims": sims, "seconds_per_move": match["seconds_per_move_a"], "wins": match["wins_a"], "games": games}
-        _log(f"  {kind} sims {sims}: {row['seconds_per_move']*1000:.2f} ms/move")
-        return row
-
-    _log("calibrating seconds per move")
-    calibration = [time_at("pv", s) for s in (16, 32, 64)] + [time_at("uct", s) for s in (32, 64, 128, 256)]
-
-    def closest_time_pair(target_ms):
-        pvs = [r for r in calibration if r["kind"] == "pv"]
-        ucts = [r for r in calibration if r["kind"] == "uct"]
-        best = None
-        for p in pvs:
-            for u in ucts:
-                gap = abs(p["seconds_per_move"] - u["seconds_per_move"])
-                if best is None or gap < best[0]:
-                    best = (gap, p, u)
-        return best
-
-    # Primary equal-time pair: smallest absolute gap. Also an equal-simulation pair at 32 and 64.
-    _, pv_t, uct_t = closest_time_pair(None)
-    equal_time = _public(play_match(
-        PVMCTSAgent(net, "basic", sims=pv_t["sims"], c_puct=1.5),
-        UCTAgent(sims=uct_t["sims"], c=1.4, width=12),
-        24,
-        np.random.default_rng(510),
-    ))
-    equal_time["pv_sims"] = pv_t["sims"]
-    equal_time["uct_sims"] = uct_t["sims"]
-    equal_time["pv_ms"] = pv_t["seconds_per_move"] * 1000
-    equal_time["uct_ms"] = uct_t["seconds_per_move"] * 1000
-    _log(f"equal time PV {pv_t['sims']} vs UCT {uct_t['sims']}: {equal_time['wins_a']}/24")
-
-    equal_sims = []
-    for sims in (32, 64):
-        match = _public(play_match(
-            PVMCTSAgent(net, "basic", sims=sims, c_puct=1.5),
-            UCTAgent(sims=sims, c=1.4, width=12),
-            24,
-            np.random.default_rng(520 + sims),
-        ))
-        match["sims"] = sims
-        equal_sims.append(match)
-        _log(f"equal sims {sims}: PV wins {match['wins_a']}/24  ms {match['seconds_per_move_a']*1000:.2f}/{match['seconds_per_move_b']*1000:.2f}")
-
-    payload = {
-        "why_3000": (
-            "The proposal's 3,000 games was a size target, not a tuned sample size. "
-            "A 3-plane board has 363 inputs. The course preferred at least 100 observations per variable, "
-            "which is about 36,000 positions. At roughly 34 moves per game that is about 1,100 games, "
-            "and 3,000 games was chosen to sit above that with room for a held-out split."
-        ),
-        "scale": scale_rows,
-        "scale_epochs": epochs,
-        "scale_pool_games": int(data["game_id"].max() + 1),
-        "calibration": calibration,
-        "equal_time": equal_time,
-        "equal_sims": equal_sims,
-        "seconds": round(time.perf_counter() - t0, 1),
-    }
-    (OUT / "followup.json").write_text(json.dumps(payload, indent=2))
-    _log(f"wrote followup.json in {payload['seconds']}s")
-    return payload
+    s1 = json.loads((OUT / "stage1.json").read_text())
+    arch, mode, lr = s1["architecture"]["chosen"], s1["feature_selection"]["chosen"], s1["learning_rate"]["chosen"]
+    epochs, steps = s1["architecture"]["epochs"], s1["architecture"]["steps_per_epoch"]
+    raw = np.load(OUT / "alphabeta_selfplay.npz")
+    _DATA["pool"] = {k: raw[k] for k in raw.files}
+    _log(f"training {len(SIZES)} networks")
+    with mp.get_context("fork").Pool(2) as pool:
+        rows = pool.map(_train, [(n, arch, mode, lr, epochs, steps) for n in SIZES], chunksize=1)
+    openings = make_openings(15 if not QUICK else 2, 9000)
+    ab = ("alphabeta", s1["depth"]["chosen"], 6)
+    jobs = []
+    for r in rows:
+        jobs.append({"a": ("greedy", r["path"]), "b": ("random",), "openings": openings, "seed": 91_000 + r["games"],
+                     "tags": {"vs": "random", "train_games": r["games"]}})
+        jobs.append({"a": ("greedy", r["path"]), "b": ab, "openings": openings, "seed": 92_000 + r["games"],
+                     "tags": {"vs": "alphabeta", "train_games": r["games"]}})
+    matches = run_jobs(jobs, log=_log)
+    for r in rows:
+        for m in matches:
+            if m["train_games"] == r["games"]:
+                r[f"vs_{m['vs']}"] = {k: v for k, v in m.items() if k != "games_log"}
+        os.remove(r.pop("path"))
+    out = {"arch": arch, "mode": mode, "lr": lr, "epochs": epochs, "steps_per_epoch": steps, "rows": rows,
+           "seconds": round(time.perf_counter() - t0, 1)}
+    (OUT / "followup.json").write_text(json.dumps(out, indent=1))
+    _log(f"followup done in {out['seconds']}s")
+    return out
 
 
 if __name__ == "__main__":

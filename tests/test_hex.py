@@ -82,3 +82,85 @@ def test_edges_feature_shape_and_rotation():
 def test_wilson_contains_half_for_an_even_match():
     low, high = wilson_interval(10, 20)
     assert low < 0.5 < high
+
+
+# ---------------------------------------------------------------------------
+# Search sanity checks and match pairing, added after the terminal-visit bug.
+# ---------------------------------------------------------------------------
+
+def _must_win_now():
+    """Black to move. (10, 5) wins for Black, and if Black does not take it,
+    White takes it next move and wins along the bottom row."""
+    import numpy as np
+    from hexai.engine import Board
+
+    b = np.zeros((11, 11), dtype=np.int8)
+    for r in range(10):
+        b[r, 5] = 1
+    for c in range(11):
+        if c != 5:
+            b[10, c] = 2
+    s = Board(11, b)
+    s.to_move = 1
+    return s
+
+
+def test_must_win_position_is_set_up_correctly():
+    s = _must_win_now()
+    assert s.winner == 0
+    wins = [m for m in s.legal() if (lambda t: (t.play(*m), t.winner)[1])(s.clone()) == 1]
+    assert wins == [(10, 5)]
+
+
+def test_search_agents_play_the_winning_move():
+    import numpy as np
+    from hexai.agents import AlphaBetaAgent, UCTAgent
+
+    rng = np.random.default_rng(0)
+    for agent in (AlphaBetaAgent(1, 6), AlphaBetaAgent(3, 6), UCTAgent(sims=40), UCTAgent(sims=160)):
+        for _ in range(5):
+            assert agent.select(_must_win_now(), rng) == (10, 5), agent.name
+
+
+def test_pv_mcts_plays_the_winning_move():
+    import numpy as np
+    from hexai.agents import PVMCTSAgent
+    from hexai.model import load_checkpoint
+    net, mode, _ = load_checkpoint("checkpoints/final.pt")
+    agent = PVMCTSAgent(net, mode, sims=32)
+    assert agent.select(_must_win_now(), np.random.default_rng(0)) == (10, 5)
+
+
+def test_every_opening_is_played_with_both_colours():
+    import numpy as np
+    from hexai.agents import RandomAgent
+    from hexai.evaluate import OPENINGS, play_match
+
+    m = play_match(RandomAgent(), RandomAgent(), 2 * len(OPENINGS), np.random.default_rng(0))
+    seen = {}
+    for g in m["games_log"]:
+        seen.setdefault(tuple(g["opening"]), set()).add(g["a_black"])
+    assert len(seen) == len(OPENINGS)
+    assert all(v == {True, False} for v in seen.values())
+
+
+def test_engine_matches_openspiel():
+    import numpy as np
+    import pytest
+    pyspiel = pytest.importorskip("pyspiel")
+    from hexai.engine import Board
+
+    game = pyspiel.load_game("hex", {"board_size": 11})
+    rng = np.random.default_rng(0)
+    for _ in range(300):
+        ours, theirs = Board(11), game.new_initial_state()
+        while True:
+            assert (ours.winner != 0) == theirs.is_terminal()
+            if theirs.is_terminal():
+                assert ours.winner == (1 if theirs.returns()[0] > 0 else 2)
+                break
+            legal = sorted(r * 11 + c for r, c in ours.legal())
+            assert legal == sorted(theirs.legal_actions())
+            a = int(rng.choice(legal))
+            ours.play(a // 11, a % 11)
+            theirs.apply_action(a)

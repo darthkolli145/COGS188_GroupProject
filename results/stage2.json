@@ -1,0 +1,310 @@
+{
+ "config": {
+  "generations": 3,
+  "games_per_gen": 120,
+  "sims": 32,
+  "c_puct": 1.5,
+  "temp_moves": 10,
+  "dirichlet_alpha": 0.15,
+  "noise_frac": 0.25,
+  "window": 40000,
+  "epochs": 3,
+  "steps_per_epoch": 120,
+  "gate_openings": 15,
+  "gate_threshold": 0.55,
+  "eval_openings": 15
+ },
+ "lr": 0.001,
+ "alphabeta_depth": 2,
+ "history": [
+  {
+   "generation": 0,
+   "accepted": true,
+   "best_generation": 0,
+   "vs_alphabeta_pv": {
+    "a": "PV MCTS 32 c=1.5 [rl_gen0]",
+    "b": "Alpha beta d2",
+    "games": 30,
+    "wins_a": 9,
+    "win_rate_a": 0.3,
+    "wilson_low": 0.16664562643958933,
+    "wilson_high": 0.4787612101166018,
+    "binom_p": 0.042773945257067694,
+    "seconds_per_move_a": 0.06726700063181852,
+    "seconds_per_move_b": 0.003345864820633654
+   },
+   "vs_alphabeta_greedy": {
+    "a": "Greedy [rl_gen0]",
+    "b": "Alpha beta d2",
+    "games": 30,
+    "wins_a": 6,
+    "win_rate_a": 0.2,
+    "wilson_low": 0.09504978102401235,
+    "wilson_high": 0.37306047381027446,
+    "binom_p": 0.0014309063553810122,
+    "seconds_per_move_a": 0.0018630523454242168,
+    "seconds_per_move_b": 0.0032182738841530314
+   }
+  },
+  {
+   "generation": 1,
+   "accepted": false,
+   "best_generation": 0,
+   "selfplay_games": 120,
+   "selfplay_positions": 4433,
+   "mean_game_length": 37.94166666666667,
+   "black_win_rate": 0.6416666666666667,
+   "mean_target_max_prob": 0.4559623897075653,
+   "window_positions": 39971,
+   "selfplay_seconds": 165.6634866139998,
+   "train_seconds": 72.77159783800016,
+   "train_history": [
+    {
+     "epoch": 1,
+     "train_loss": 3.7768706381320953,
+     "val_loss": 4.337584376335144,
+     "val_value_mse": 0.5963703393936157,
+     "val_policy_nll": 3.7412140369415283,
+     "val_policy_acc": 0.19525,
+     "best_so_far": true
+    },
+    {
+     "epoch": 2,
+     "train_loss": 3.6311777273813886,
+     "val_loss": 4.275103509426117,
+     "val_value_mse": 0.5229248404502869,
+     "val_policy_nll": 3.75217866897583,
+     "val_policy_acc": 0.1895,
+     "best_so_far": true
+    },
+    {
+     "epoch": 3,
+     "train_loss": 3.531967888275782,
+     "val_loss": 4.347289204597473,
+     "val_value_mse": 0.6023238897323608,
+     "val_policy_nll": 3.7449653148651123,
+     "val_policy_acc": 0.22725
+    }
+   ],
+   "best_epoch": {
+    "epoch": 2,
+    "train_loss": 3.6311777273813886,
+    "val_loss": 4.275103509426117,
+    "val_value_mse": 0.5229248404502869,
+    "val_policy_nll": 3.75217866897583,
+    "val_policy_acc": 0.1895,
+    "best_so_far": true
+   },
+   "gate": {
+    "a": "PV MCTS 32 c=1.5 [rl_gen1]",
+    "b": "PV MCTS 32 c=1.5 [rl_gen0]",
+    "games": 30,
+    "wins_a": 13,
+    "win_rate_a": 0.43333333333333335,
+    "wilson_low": 0.2737723743061511,
+    "wilson_high": 0.6080299045459127,
+    "binom_p": 0.5846647117286922,
+    "seconds_per_move_a": 0.06924844612073036,
+    "seconds_per_move_b": 0.0684529785034062
+   },
+   "vs_alphabeta_pv": {
+    "a": "PV MCTS 32 c=1.5 [rl_gen1]",
+    "b": "Alpha beta d2",
+    "games": 30,
+    "wins_a": 21,
+    "win_rate_a": 0.7,
+    "wilson_low": 0.5212387898833981,
+    "wilson_high": 0.8333543735604105,
+    "binom_p": 0.042773945257067694,
+    "seconds_per_move_a": 0.06668027034245172,
+    "seconds_per_move_b": 0.0033991064583355417
+   },
+   "vs_alphabeta_greedy": {
+    "a": "Greedy [rl_gen1]",
+    "b": "Alpha beta d2",
+    "games": 30,
+    "wins_a": 11,
+    "win_rate_a": 0.36666666666666664,
+    "wilson_low": 0.21873702204017678,
+    "wilson_high": 0.5448675356639506,
+    "binom_p": 0.20048842206597334,
+    "seconds_per_move_a": 0.001969472249989079,
+    "seconds_per_move_b": 0.0033809615202030864
+   }
+  },
+  {
+   "generation": 2,
+   "accepted": true,
+   "best_generation": 2,
+   "selfplay_games": 120,
+   "selfplay_positions": 4366,
+   "mean_game_length": 37.38333333333333,
+   "black_win_rate": 0.6,
+   "mean_target_max_prob": 0.45683977007865906,
+   "window_positions": 39978,
+   "selfplay_seconds": 172.6026909430002,
+   "train_seconds": 76.5073589019994,
+   "train_history": [
+    {
+     "epoch": 1,
+     "train_loss": 3.8439018925031028,
+     "val_loss": 5.0759336948394775,
+     "val_value_mse": 0.7609865665435791,
+     "val_policy_nll": 4.314947128295898,
+     "val_policy_acc": 0.12125,
+     "best_so_far": true
+    },
+    {
+     "epoch": 2,
+     "train_loss": 3.729963992039363,
+     "val_loss": 5.047787964344025,
+     "val_value_mse": 0.6514213681221008,
+     "val_policy_nll": 4.396366596221924,
+     "val_policy_acc": 0.12275,
+     "best_so_far": true
+    },
+    {
+     "epoch": 3,
+     "train_loss": 3.6025461773077647,
+     "val_loss": 5.008235991001129,
+     "val_value_mse": 0.7314081788063049,
+     "val_policy_nll": 4.276827812194824,
+     "val_policy_acc": 0.11525,
+     "best_so_far": true
+    }
+   ],
+   "best_epoch": {
+    "epoch": 3,
+    "train_loss": 3.6025461773077647,
+    "val_loss": 5.008235991001129,
+    "val_value_mse": 0.7314081788063049,
+    "val_policy_nll": 4.276827812194824,
+    "val_policy_acc": 0.11525,
+    "best_so_far": true
+   },
+   "gate": {
+    "a": "PV MCTS 32 c=1.5 [rl_gen2]",
+    "b": "PV MCTS 32 c=1.5 [rl_gen0]",
+    "games": 30,
+    "wins_a": 25,
+    "win_rate_a": 0.8333333333333334,
+    "wilson_low": 0.6643529481431982,
+    "wilson_high": 0.9266356575964831,
+    "binom_p": 0.0003249142318964005,
+    "seconds_per_move_a": 0.07112317312625868,
+    "seconds_per_move_b": 0.07350918313881141
+   },
+   "vs_alphabeta_pv": {
+    "a": "PV MCTS 32 c=1.5 [rl_gen2]",
+    "b": "Alpha beta d2",
+    "games": 30,
+    "wins_a": 16,
+    "win_rate_a": 0.5333333333333333,
+    "wilson_low": 0.3614201328152505,
+    "wilson_high": 0.6976787277587178,
+    "binom_p": 0.8555355519056321,
+    "seconds_per_move_a": 0.07255499093184031,
+    "seconds_per_move_b": 0.003526700563859392
+   },
+   "vs_alphabeta_greedy": {
+    "a": "Greedy [rl_gen2]",
+    "b": "Alpha beta d2",
+    "games": 30,
+    "wins_a": 14,
+    "win_rate_a": 0.4666666666666667,
+    "wilson_low": 0.30232127224128236,
+    "wilson_high": 0.6385798671847496,
+    "binom_p": 0.8555355519056321,
+    "seconds_per_move_a": 0.0023610156172028554,
+    "seconds_per_move_b": 0.003679491980670531
+   }
+  },
+  {
+   "generation": 3,
+   "accepted": false,
+   "best_generation": 2,
+   "selfplay_games": 120,
+   "selfplay_positions": 3961,
+   "mean_game_length": 34.00833333333333,
+   "black_win_rate": 0.5916666666666667,
+   "mean_target_max_prob": 0.40057751536369324,
+   "window_positions": 39987,
+   "selfplay_seconds": 165.64241740600028,
+   "train_seconds": 76.60756915500042,
+   "train_history": [
+    {
+     "epoch": 1,
+     "train_loss": 3.743361226717631,
+     "val_loss": 4.5798890590667725,
+     "val_value_mse": 0.5849897861480713,
+     "val_policy_nll": 3.994899272918701,
+     "val_policy_acc": 0.145,
+     "best_so_far": true
+    },
+    {
+     "epoch": 2,
+     "train_loss": 3.6521361728509265,
+     "val_loss": 4.647090911865234,
+     "val_value_mse": 0.6460371017456055,
+     "val_policy_nll": 4.001053810119629,
+     "val_policy_acc": 0.1365
+    },
+    {
+     "epoch": 3,
+     "train_loss": 3.5548281292120616,
+     "val_loss": 4.64948832988739,
+     "val_value_mse": 0.5916088819503784,
+     "val_policy_nll": 4.057879447937012,
+     "val_policy_acc": 0.14075
+    }
+   ],
+   "best_epoch": {
+    "epoch": 1,
+    "train_loss": 3.743361226717631,
+    "val_loss": 4.5798890590667725,
+    "val_value_mse": 0.5849897861480713,
+    "val_policy_nll": 3.994899272918701,
+    "val_policy_acc": 0.145,
+    "best_so_far": true
+   },
+   "gate": {
+    "a": "PV MCTS 32 c=1.5 [rl_gen3]",
+    "b": "PV MCTS 32 c=1.5 [rl_gen2]",
+    "games": 30,
+    "wins_a": 11,
+    "win_rate_a": 0.36666666666666664,
+    "wilson_low": 0.21873702204017678,
+    "wilson_high": 0.5448675356639506,
+    "binom_p": 0.20048842206597334,
+    "seconds_per_move_a": 0.07491012081068382,
+    "seconds_per_move_b": 0.07294698399645384
+   },
+   "vs_alphabeta_pv": {
+    "a": "PV MCTS 32 c=1.5 [rl_gen3]",
+    "b": "Alpha beta d2",
+    "games": 30,
+    "wins_a": 17,
+    "win_rate_a": 0.5666666666666667,
+    "wilson_low": 0.3919700954540873,
+    "wilson_high": 0.7262276256938489,
+    "binom_p": 0.5846647117286922,
+    "seconds_per_move_a": 0.07322238189278225,
+    "seconds_per_move_b": 0.003517765364843369
+   },
+   "vs_alphabeta_greedy": {
+    "a": "Greedy [rl_gen3]",
+    "b": "Alpha beta d2",
+    "games": 30,
+    "wins_a": 8,
+    "win_rate_a": 0.26666666666666666,
+    "wilson_low": 0.14182495553910618,
+    "wilson_high": 0.4444830204431169,
+    "binom_p": 0.016124801710247997,
+    "seconds_per_move_a": 0.0024455173869244017,
+    "seconds_per_move_b": 0.0040006063926076975
+   }
+  }
+ ],
+ "final_generation": 2,
+ "seconds": 1081.3
+}

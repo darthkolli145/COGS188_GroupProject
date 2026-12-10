@@ -219,7 +219,11 @@ def expand_priors(node: _Node, state: Board, priors: np.ndarray):
 
 def uct_search(node, state, player, c, width, rng, seed):
     if state.winner:
-        return 1.0 if state.winner == player else -1.0
+        # Count the visit so a game-ending move can win the final visit-count vote.
+        result = 1.0 if state.winner == player else -1.0
+        node.visits += 1
+        node.value += result
+        return result
     # First visit evaluates the node with a rollout. The next visit expands it,
     # so later simulations actually grow a tree instead of repeating one ply.
     if not node.children:
@@ -243,7 +247,10 @@ def pv_search(node, state, player, c_puct, net, feature_mode, device):
     from .model import policy_value
 
     if state.winner:
-        return 1.0 if state.winner == player else -1.0
+        result = 1.0 if state.winner == player else -1.0
+        node.visits += 1
+        node.value += result
+        return result
     if not node.children:
         priors, value = policy_value(net, state.board, player, feature_mode, device)
         expand_priors(node, state, priors)

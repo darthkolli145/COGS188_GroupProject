@@ -1,0 +1,4081 @@
+{
+ "agents": [
+  [
+   "random"
+  ],
+  [
+   "alphabeta",
+   2,
+   6
+  ],
+  [
+   "uct",
+   100,
+   1.4,
+   12
+  ],
+  [
+   "pv",
+   "/home/claude/darthkolli145/fixed/checkpoints/final.pt",
+   50,
+   1.5
+  ],
+  [
+   "greedy",
+   "/home/claude/darthkolli145/fixed/checkpoints/final.pt"
+  ],
+  [
+   "greedy",
+   "/home/claude/darthkolli145/fixed/checkpoints/imitation.pt"
+  ]
+ ],
+ "openings": [
+  [
+   6,
+   2
+  ],
+  [
+   0,
+   1
+  ],
+  [
+   9,
+   8
+  ],
+  [
+   7,
+   10
+  ],
+  [
+   2,
+   8
+  ],
+  [
+   7,
+   7
+  ],
+  [
+   8,
+   7
+  ],
+  [
+   4,
+   9
+  ],
+  [
+   2,
+   2
+  ],
+  [
+   8,
+   10
+  ]
+ ],
+ "matches": [
+  {
+   "a": "Alpha beta d2",
+   "b": "Random",
+   "games": 20,
+   "wins_a": 20,
+   "win_rate_a": 1.0,
+   "wilson_low": 0.8388698745050667,
+   "wilson_high": 1.0,
+   "binom_p": 1.9073486328125e-06,
+   "seconds_per_move_a": 0.0037749206625524796,
+   "seconds_per_move_b": 2.807979131514161e-05,
+   "games_log": [
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      6,
+      2
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 2,
+     "a_won": true,
+     "opening": [
+      6,
+      2
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      0,
+      1
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 2,
+     "a_won": true,
+     "opening": [
+      0,
+      1
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      9,
+      8
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 2,
+     "a_won": true,
+     "opening": [
+      9,
+      8
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      7,
+      10
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 2,
+     "a_won": true,
+     "opening": [
+      7,
+      10
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      2,
+      8
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 2,
+     "a_won": true,
+     "opening": [
+      2,
+      8
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      7,
+      7
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 2,
+     "a_won": true,
+     "opening": [
+      7,
+      7
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      8,
+      7
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 2,
+     "a_won": true,
+     "opening": [
+      8,
+      7
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      4,
+      9
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 2,
+     "a_won": true,
+     "opening": [
+      4,
+      9
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      2,
+      2
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 2,
+     "a_won": true,
+     "opening": [
+      2,
+      2
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      8,
+      10
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 2,
+     "a_won": true,
+     "opening": [
+      8,
+      10
+     ]
+    }
+   ],
+   "a_spec": [
+    "alphabeta",
+    2,
+    6
+   ],
+   "b_spec": [
+    "random"
+   ],
+   "seed": 70000,
+   "seconds": 0.9162053939999169,
+   "openings": [
+    [
+     6,
+     2
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     9,
+     8
+    ],
+    [
+     7,
+     10
+    ],
+    [
+     2,
+     8
+    ],
+    [
+     7,
+     7
+    ],
+    [
+     8,
+     7
+    ],
+    [
+     4,
+     9
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     8,
+     10
+    ]
+   ]
+  },
+  {
+   "a": "UCT 100 c=1.4",
+   "b": "Random",
+   "games": 20,
+   "wins_a": 20,
+   "win_rate_a": 1.0,
+   "wilson_low": 0.8388698745050667,
+   "wilson_high": 1.0,
+   "binom_p": 1.9073486328125e-06,
+   "seconds_per_move_a": 0.010914516506177896,
+   "seconds_per_move_b": 1.6897149690075416e-05,
+   "games_log": [
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      6,
+      2
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 2,
+     "a_won": true,
+     "opening": [
+      6,
+      2
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      0,
+      1
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 2,
+     "a_won": true,
+     "opening": [
+      0,
+      1
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      9,
+      8
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 2,
+     "a_won": true,
+     "opening": [
+      9,
+      8
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      7,
+      10
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 2,
+     "a_won": true,
+     "opening": [
+      7,
+      10
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      2,
+      8
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 2,
+     "a_won": true,
+     "opening": [
+      2,
+      8
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      7,
+      7
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 2,
+     "a_won": true,
+     "opening": [
+      7,
+      7
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      8,
+      7
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 2,
+     "a_won": true,
+     "opening": [
+      8,
+      7
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      4,
+      9
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 2,
+     "a_won": true,
+     "opening": [
+      4,
+      9
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      2,
+      2
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 2,
+     "a_won": true,
+     "opening": [
+      2,
+      2
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      8,
+      10
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 2,
+     "a_won": true,
+     "opening": [
+      8,
+      10
+     ]
+    }
+   ],
+   "a_spec": [
+    "uct",
+    100,
+    1.4,
+    12
+   ],
+   "b_spec": [
+    "random"
+   ],
+   "seed": 70031,
+   "seconds": 3.545250713999849,
+   "openings": [
+    [
+     6,
+     2
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     9,
+     8
+    ],
+    [
+     7,
+     10
+    ],
+    [
+     2,
+     8
+    ],
+    [
+     7,
+     7
+    ],
+    [
+     8,
+     7
+    ],
+    [
+     4,
+     9
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     8,
+     10
+    ]
+   ]
+  },
+  {
+   "a": "PV MCTS 50 c=1.5 [final]",
+   "b": "Random",
+   "games": 20,
+   "wins_a": 20,
+   "win_rate_a": 1.0,
+   "wilson_low": 0.8388698745050667,
+   "wilson_high": 1.0,
+   "binom_p": 1.9073486328125e-06,
+   "seconds_per_move_a": 0.10374845317784477,
+   "seconds_per_move_b": 3.747041151700053e-05,
+   "games_log": [
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      6,
+      2
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 2,
+     "a_won": true,
+     "opening": [
+      6,
+      2
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      0,
+      1
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 2,
+     "a_won": true,
+     "opening": [
+      0,
+      1
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      9,
+      8
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 2,
+     "a_won": true,
+     "opening": [
+      9,
+      8
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      7,
+      10
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 2,
+     "a_won": true,
+     "opening": [
+      7,
+      10
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      2,
+      8
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 2,
+     "a_won": true,
+     "opening": [
+      2,
+      8
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      7,
+      7
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 2,
+     "a_won": true,
+     "opening": [
+      7,
+      7
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      8,
+      7
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 2,
+     "a_won": true,
+     "opening": [
+      8,
+      7
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      4,
+      9
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 2,
+     "a_won": true,
+     "opening": [
+      4,
+      9
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      2,
+      2
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 2,
+     "a_won": true,
+     "opening": [
+      2,
+      2
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      8,
+      10
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 2,
+     "a_won": true,
+     "opening": [
+      8,
+      10
+     ]
+    }
+   ],
+   "a_spec": [
+    "pv",
+    "/home/claude/darthkolli145/fixed/checkpoints/final.pt",
+    50,
+    1.5
+   ],
+   "b_spec": [
+    "random"
+   ],
+   "seed": 70062,
+   "seconds": 26.263648439999997,
+   "openings": [
+    [
+     6,
+     2
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     9,
+     8
+    ],
+    [
+     7,
+     10
+    ],
+    [
+     2,
+     8
+    ],
+    [
+     7,
+     7
+    ],
+    [
+     8,
+     7
+    ],
+    [
+     4,
+     9
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     8,
+     10
+    ]
+   ]
+  },
+  {
+   "a": "Greedy [final]",
+   "b": "Random",
+   "games": 20,
+   "wins_a": 20,
+   "win_rate_a": 1.0,
+   "wilson_low": 0.8388698745050667,
+   "wilson_high": 1.0,
+   "binom_p": 1.9073486328125e-06,
+   "seconds_per_move_a": 0.001687581862072342,
+   "seconds_per_move_b": 2.2485111579468263e-05,
+   "games_log": [
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      6,
+      2
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 2,
+     "a_won": true,
+     "opening": [
+      6,
+      2
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      0,
+      1
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 2,
+     "a_won": true,
+     "opening": [
+      0,
+      1
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      9,
+      8
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 2,
+     "a_won": true,
+     "opening": [
+      9,
+      8
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      7,
+      10
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 2,
+     "a_won": true,
+     "opening": [
+      7,
+      10
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      2,
+      8
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 2,
+     "a_won": true,
+     "opening": [
+      2,
+      8
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      7,
+      7
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 2,
+     "a_won": true,
+     "opening": [
+      7,
+      7
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      8,
+      7
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 2,
+     "a_won": true,
+     "opening": [
+      8,
+      7
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      4,
+      9
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 2,
+     "a_won": true,
+     "opening": [
+      4,
+      9
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      2,
+      2
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 2,
+     "a_won": true,
+     "opening": [
+      2,
+      2
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      8,
+      10
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 2,
+     "a_won": true,
+     "opening": [
+      8,
+      10
+     ]
+    }
+   ],
+   "a_spec": [
+    "greedy",
+    "/home/claude/darthkolli145/fixed/checkpoints/final.pt"
+   ],
+   "b_spec": [
+    "random"
+   ],
+   "seed": 70093,
+   "seconds": 0.45049956100046984,
+   "openings": [
+    [
+     6,
+     2
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     9,
+     8
+    ],
+    [
+     7,
+     10
+    ],
+    [
+     2,
+     8
+    ],
+    [
+     7,
+     7
+    ],
+    [
+     8,
+     7
+    ],
+    [
+     4,
+     9
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     8,
+     10
+    ]
+   ]
+  },
+  {
+   "a": "Greedy [imitation]",
+   "b": "Random",
+   "games": 20,
+   "wins_a": 20,
+   "win_rate_a": 1.0,
+   "wilson_low": 0.8388698745050667,
+   "wilson_high": 1.0,
+   "binom_p": 1.9073486328125e-06,
+   "seconds_per_move_a": 0.002102472676387769,
+   "seconds_per_move_b": 3.581092493401808e-05,
+   "games_log": [
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      6,
+      2
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 2,
+     "a_won": true,
+     "opening": [
+      6,
+      2
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      0,
+      1
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 2,
+     "a_won": true,
+     "opening": [
+      0,
+      1
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      9,
+      8
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 2,
+     "a_won": true,
+     "opening": [
+      9,
+      8
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      7,
+      10
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 2,
+     "a_won": true,
+     "opening": [
+      7,
+      10
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      2,
+      8
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 2,
+     "a_won": true,
+     "opening": [
+      2,
+      8
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      7,
+      7
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 2,
+     "a_won": true,
+     "opening": [
+      7,
+      7
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      8,
+      7
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 2,
+     "a_won": true,
+     "opening": [
+      8,
+      7
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      4,
+      9
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 2,
+     "a_won": true,
+     "opening": [
+      4,
+      9
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      2,
+      2
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 2,
+     "a_won": true,
+     "opening": [
+      2,
+      2
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      8,
+      10
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 2,
+     "a_won": true,
+     "opening": [
+      8,
+      10
+     ]
+    }
+   ],
+   "a_spec": [
+    "greedy",
+    "/home/claude/darthkolli145/fixed/checkpoints/imitation.pt"
+   ],
+   "b_spec": [
+    "random"
+   ],
+   "seed": 70124,
+   "seconds": 0.7416942929994548,
+   "openings": [
+    [
+     6,
+     2
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     9,
+     8
+    ],
+    [
+     7,
+     10
+    ],
+    [
+     2,
+     8
+    ],
+    [
+     7,
+     7
+    ],
+    [
+     8,
+     7
+    ],
+    [
+     4,
+     9
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     8,
+     10
+    ]
+   ]
+  },
+  {
+   "a": "UCT 100 c=1.4",
+   "b": "Alpha beta d2",
+   "games": 20,
+   "wins_a": 0,
+   "win_rate_a": 0.0,
+   "wilson_low": 0.0,
+   "wilson_high": 0.16113012549493322,
+   "binom_p": 1.9073486328125e-06,
+   "seconds_per_move_a": 0.01066899948099172,
+   "seconds_per_move_b": 0.0033764134548369615,
+   "games_log": [
+    {
+     "a_black": true,
+     "winner": 2,
+     "a_won": false,
+     "opening": [
+      6,
+      2
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 1,
+     "a_won": false,
+     "opening": [
+      6,
+      2
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 2,
+     "a_won": false,
+     "opening": [
+      0,
+      1
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 1,
+     "a_won": false,
+     "opening": [
+      0,
+      1
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 2,
+     "a_won": false,
+     "opening": [
+      9,
+      8
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 1,
+     "a_won": false,
+     "opening": [
+      9,
+      8
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 2,
+     "a_won": false,
+     "opening": [
+      7,
+      10
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 1,
+     "a_won": false,
+     "opening": [
+      7,
+      10
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 2,
+     "a_won": false,
+     "opening": [
+      2,
+      8
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 1,
+     "a_won": false,
+     "opening": [
+      2,
+      8
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 2,
+     "a_won": false,
+     "opening": [
+      7,
+      7
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 1,
+     "a_won": false,
+     "opening": [
+      7,
+      7
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 2,
+     "a_won": false,
+     "opening": [
+      8,
+      7
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 1,
+     "a_won": false,
+     "opening": [
+      8,
+      7
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 2,
+     "a_won": false,
+     "opening": [
+      4,
+      9
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 1,
+     "a_won": false,
+     "opening": [
+      4,
+      9
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 2,
+     "a_won": false,
+     "opening": [
+      2,
+      2
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 1,
+     "a_won": false,
+     "opening": [
+      2,
+      2
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 2,
+     "a_won": false,
+     "opening": [
+      8,
+      10
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 1,
+     "a_won": false,
+     "opening": [
+      8,
+      10
+     ]
+    }
+   ],
+   "a_spec": [
+    "uct",
+    100,
+    1.4,
+    12
+   ],
+   "b_spec": [
+    "alphabeta",
+    2,
+    6
+   ],
+   "seed": 70155,
+   "seconds": 4.096927165000125,
+   "openings": [
+    [
+     6,
+     2
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     9,
+     8
+    ],
+    [
+     7,
+     10
+    ],
+    [
+     2,
+     8
+    ],
+    [
+     7,
+     7
+    ],
+    [
+     8,
+     7
+    ],
+    [
+     4,
+     9
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     8,
+     10
+    ]
+   ]
+  },
+  {
+   "a": "PV MCTS 50 c=1.5 [final]",
+   "b": "Alpha beta d2",
+   "games": 20,
+   "wins_a": 10,
+   "win_rate_a": 0.5,
+   "wilson_low": 0.2992949144298199,
+   "wilson_high": 0.7007050855701801,
+   "binom_p": 1.0,
+   "seconds_per_move_a": 0.11087000700959665,
+   "seconds_per_move_b": 0.0034031014089245387,
+   "games_log": [
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      6,
+      2
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 2,
+     "a_won": true,
+     "opening": [
+      6,
+      2
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      0,
+      1
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 1,
+     "a_won": false,
+     "opening": [
+      0,
+      1
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 2,
+     "a_won": false,
+     "opening": [
+      9,
+      8
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 1,
+     "a_won": false,
+     "opening": [
+      9,
+      8
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      7,
+      10
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 1,
+     "a_won": false,
+     "opening": [
+      7,
+      10
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 2,
+     "a_won": false,
+     "opening": [
+      2,
+      8
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 1,
+     "a_won": false,
+     "opening": [
+      2,
+      8
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      7,
+      7
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 2,
+     "a_won": true,
+     "opening": [
+      7,
+      7
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 2,
+     "a_won": false,
+     "opening": [
+      8,
+      7
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 2,
+     "a_won": true,
+     "opening": [
+      8,
+      7
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      4,
+      9
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 1,
+     "a_won": false,
+     "opening": [
+      4,
+      9
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      2,
+      2
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 2,
+     "a_won": true,
+     "opening": [
+      2,
+      2
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 2,
+     "a_won": false,
+     "opening": [
+      8,
+      10
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 1,
+     "a_won": false,
+     "opening": [
+      8,
+      10
+     ]
+    }
+   ],
+   "a_spec": [
+    "pv",
+    "/home/claude/darthkolli145/fixed/checkpoints/final.pt",
+    50,
+    1.5
+   ],
+   "b_spec": [
+    "alphabeta",
+    2,
+    6
+   ],
+   "seed": 70186,
+   "seconds": 35.91743759899964,
+   "openings": [
+    [
+     6,
+     2
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     9,
+     8
+    ],
+    [
+     7,
+     10
+    ],
+    [
+     2,
+     8
+    ],
+    [
+     7,
+     7
+    ],
+    [
+     8,
+     7
+    ],
+    [
+     4,
+     9
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     8,
+     10
+    ]
+   ]
+  },
+  {
+   "a": "Greedy [final]",
+   "b": "Alpha beta d2",
+   "games": 20,
+   "wins_a": 7,
+   "win_rate_a": 0.35,
+   "wilson_low": 0.18118954786794464,
+   "wilson_high": 0.5671494897805354,
+   "binom_p": 0.26317596435546875,
+   "seconds_per_move_a": 0.0025490095087948965,
+   "seconds_per_move_b": 0.003928913489599179,
+   "games_log": [
+    {
+     "a_black": true,
+     "winner": 2,
+     "a_won": false,
+     "opening": [
+      6,
+      2
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 2,
+     "a_won": true,
+     "opening": [
+      6,
+      2
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      0,
+      1
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 1,
+     "a_won": false,
+     "opening": [
+      0,
+      1
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      9,
+      8
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 2,
+     "a_won": true,
+     "opening": [
+      9,
+      8
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 2,
+     "a_won": false,
+     "opening": [
+      7,
+      10
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 2,
+     "a_won": true,
+     "opening": [
+      7,
+      10
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 2,
+     "a_won": false,
+     "opening": [
+      2,
+      8
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 1,
+     "a_won": false,
+     "opening": [
+      2,
+      8
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      7,
+      7
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 1,
+     "a_won": false,
+     "opening": [
+      7,
+      7
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      8,
+      7
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 1,
+     "a_won": false,
+     "opening": [
+      8,
+      7
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 2,
+     "a_won": false,
+     "opening": [
+      4,
+      9
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 1,
+     "a_won": false,
+     "opening": [
+      4,
+      9
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 2,
+     "a_won": false,
+     "opening": [
+      2,
+      2
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 1,
+     "a_won": false,
+     "opening": [
+      2,
+      2
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 2,
+     "a_won": false,
+     "opening": [
+      8,
+      10
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 1,
+     "a_won": false,
+     "opening": [
+      8,
+      10
+     ]
+    }
+   ],
+   "a_spec": [
+    "greedy",
+    "/home/claude/darthkolli145/fixed/checkpoints/final.pt"
+   ],
+   "b_spec": [
+    "alphabeta",
+    2,
+    6
+   ],
+   "seed": 70217,
+   "seconds": 1.865238600000339,
+   "openings": [
+    [
+     6,
+     2
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     9,
+     8
+    ],
+    [
+     7,
+     10
+    ],
+    [
+     2,
+     8
+    ],
+    [
+     7,
+     7
+    ],
+    [
+     8,
+     7
+    ],
+    [
+     4,
+     9
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     8,
+     10
+    ]
+   ]
+  },
+  {
+   "a": "Greedy [imitation]",
+   "b": "Alpha beta d2",
+   "games": 20,
+   "wins_a": 3,
+   "win_rate_a": 0.15,
+   "wilson_low": 0.05236779195949584,
+   "wilson_high": 0.36042329588695743,
+   "binom_p": 0.0025768280029296875,
+   "seconds_per_move_a": 0.0024451926234998573,
+   "seconds_per_move_b": 0.0039029768167788913,
+   "games_log": [
+    {
+     "a_black": true,
+     "winner": 2,
+     "a_won": false,
+     "opening": [
+      6,
+      2
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 1,
+     "a_won": false,
+     "opening": [
+      6,
+      2
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      0,
+      1
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 1,
+     "a_won": false,
+     "opening": [
+      0,
+      1
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 2,
+     "a_won": false,
+     "opening": [
+      9,
+      8
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 1,
+     "a_won": false,
+     "opening": [
+      9,
+      8
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 2,
+     "a_won": false,
+     "opening": [
+      7,
+      10
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 1,
+     "a_won": false,
+     "opening": [
+      7,
+      10
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      2,
+      8
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 1,
+     "a_won": false,
+     "opening": [
+      2,
+      8
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 2,
+     "a_won": false,
+     "opening": [
+      7,
+      7
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 1,
+     "a_won": false,
+     "opening": [
+      7,
+      7
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 2,
+     "a_won": false,
+     "opening": [
+      8,
+      7
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 1,
+     "a_won": false,
+     "opening": [
+      8,
+      7
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 2,
+     "a_won": false,
+     "opening": [
+      4,
+      9
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 1,
+     "a_won": false,
+     "opening": [
+      4,
+      9
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      2,
+      2
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 1,
+     "a_won": false,
+     "opening": [
+      2,
+      2
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 2,
+     "a_won": false,
+     "opening": [
+      8,
+      10
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 1,
+     "a_won": false,
+     "opening": [
+      8,
+      10
+     ]
+    }
+   ],
+   "a_spec": [
+    "greedy",
+    "/home/claude/darthkolli145/fixed/checkpoints/imitation.pt"
+   ],
+   "b_spec": [
+    "alphabeta",
+    2,
+    6
+   ],
+   "seed": 70248,
+   "seconds": 1.6523057189997417,
+   "openings": [
+    [
+     6,
+     2
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     9,
+     8
+    ],
+    [
+     7,
+     10
+    ],
+    [
+     2,
+     8
+    ],
+    [
+     7,
+     7
+    ],
+    [
+     8,
+     7
+    ],
+    [
+     4,
+     9
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     8,
+     10
+    ]
+   ]
+  },
+  {
+   "a": "PV MCTS 50 c=1.5 [final]",
+   "b": "UCT 100 c=1.4",
+   "games": 20,
+   "wins_a": 19,
+   "win_rate_a": 0.95,
+   "wilson_low": 0.7638641064874331,
+   "wilson_high": 0.9911187805671268,
+   "binom_p": 4.00543212890625e-05,
+   "seconds_per_move_a": 0.10430550852767345,
+   "seconds_per_move_b": 0.009918944400757888,
+   "games_log": [
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      6,
+      2
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 2,
+     "a_won": true,
+     "opening": [
+      6,
+      2
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      0,
+      1
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 2,
+     "a_won": true,
+     "opening": [
+      0,
+      1
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      9,
+      8
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 2,
+     "a_won": true,
+     "opening": [
+      9,
+      8
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      7,
+      10
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 2,
+     "a_won": true,
+     "opening": [
+      7,
+      10
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      2,
+      8
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 1,
+     "a_won": false,
+     "opening": [
+      2,
+      8
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      7,
+      7
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 2,
+     "a_won": true,
+     "opening": [
+      7,
+      7
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      8,
+      7
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 2,
+     "a_won": true,
+     "opening": [
+      8,
+      7
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      4,
+      9
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 2,
+     "a_won": true,
+     "opening": [
+      4,
+      9
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      2,
+      2
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 2,
+     "a_won": true,
+     "opening": [
+      2,
+      2
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      8,
+      10
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 2,
+     "a_won": true,
+     "opening": [
+      8,
+      10
+     ]
+    }
+   ],
+   "a_spec": [
+    "pv",
+    "/home/claude/darthkolli145/fixed/checkpoints/final.pt",
+    50,
+    1.5
+   ],
+   "b_spec": [
+    "uct",
+    100,
+    1.4,
+    12
+   ],
+   "seed": 70279,
+   "seconds": 31.064525964000495,
+   "openings": [
+    [
+     6,
+     2
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     9,
+     8
+    ],
+    [
+     7,
+     10
+    ],
+    [
+     2,
+     8
+    ],
+    [
+     7,
+     7
+    ],
+    [
+     8,
+     7
+    ],
+    [
+     4,
+     9
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     8,
+     10
+    ]
+   ]
+  },
+  {
+   "a": "Greedy [final]",
+   "b": "UCT 100 c=1.4",
+   "games": 20,
+   "wins_a": 15,
+   "win_rate_a": 0.75,
+   "wilson_low": 0.5312949900419365,
+   "wilson_high": 0.888139947210597,
+   "binom_p": 0.04138946533203125,
+   "seconds_per_move_a": 0.0028125789743737,
+   "seconds_per_move_b": 0.011809468876253663,
+   "games_log": [
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      6,
+      2
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 2,
+     "a_won": true,
+     "opening": [
+      6,
+      2
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 2,
+     "a_won": false,
+     "opening": [
+      0,
+      1
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 1,
+     "a_won": false,
+     "opening": [
+      0,
+      1
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      9,
+      8
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 1,
+     "a_won": false,
+     "opening": [
+      9,
+      8
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      7,
+      10
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 2,
+     "a_won": true,
+     "opening": [
+      7,
+      10
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      2,
+      8
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 1,
+     "a_won": false,
+     "opening": [
+      2,
+      8
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      7,
+      7
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 2,
+     "a_won": true,
+     "opening": [
+      7,
+      7
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      8,
+      7
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 2,
+     "a_won": true,
+     "opening": [
+      8,
+      7
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      4,
+      9
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 1,
+     "a_won": false,
+     "opening": [
+      4,
+      9
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      2,
+      2
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 2,
+     "a_won": true,
+     "opening": [
+      2,
+      2
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      8,
+      10
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 2,
+     "a_won": true,
+     "opening": [
+      8,
+      10
+     ]
+    }
+   ],
+   "a_spec": [
+    "greedy",
+    "/home/claude/darthkolli145/fixed/checkpoints/final.pt"
+   ],
+   "b_spec": [
+    "uct",
+    100,
+    1.4,
+    12
+   ],
+   "seed": 70310,
+   "seconds": 4.509512070999335,
+   "openings": [
+    [
+     6,
+     2
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     9,
+     8
+    ],
+    [
+     7,
+     10
+    ],
+    [
+     2,
+     8
+    ],
+    [
+     7,
+     7
+    ],
+    [
+     8,
+     7
+    ],
+    [
+     4,
+     9
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     8,
+     10
+    ]
+   ]
+  },
+  {
+   "a": "Greedy [imitation]",
+   "b": "UCT 100 c=1.4",
+   "games": 20,
+   "wins_a": 7,
+   "win_rate_a": 0.35,
+   "wilson_low": 0.18118954786794464,
+   "wilson_high": 0.5671494897805354,
+   "binom_p": 0.26317596435546875,
+   "seconds_per_move_a": 0.0031522808013208373,
+   "seconds_per_move_b": 0.011990738060321457,
+   "games_log": [
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      6,
+      2
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 2,
+     "a_won": true,
+     "opening": [
+      6,
+      2
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      0,
+      1
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 1,
+     "a_won": false,
+     "opening": [
+      0,
+      1
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 2,
+     "a_won": false,
+     "opening": [
+      9,
+      8
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 1,
+     "a_won": false,
+     "opening": [
+      9,
+      8
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      7,
+      10
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 1,
+     "a_won": false,
+     "opening": [
+      7,
+      10
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      2,
+      8
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 1,
+     "a_won": false,
+     "opening": [
+      2,
+      8
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 2,
+     "a_won": false,
+     "opening": [
+      7,
+      7
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 1,
+     "a_won": false,
+     "opening": [
+      7,
+      7
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 2,
+     "a_won": false,
+     "opening": [
+      8,
+      7
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 1,
+     "a_won": false,
+     "opening": [
+      8,
+      7
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 2,
+     "a_won": false,
+     "opening": [
+      4,
+      9
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 1,
+     "a_won": false,
+     "opening": [
+      4,
+      9
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      2,
+      2
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 2,
+     "a_won": true,
+     "opening": [
+      2,
+      2
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 2,
+     "a_won": false,
+     "opening": [
+      8,
+      10
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 1,
+     "a_won": false,
+     "opening": [
+      8,
+      10
+     ]
+    }
+   ],
+   "a_spec": [
+    "greedy",
+    "/home/claude/darthkolli145/fixed/checkpoints/imitation.pt"
+   ],
+   "b_spec": [
+    "uct",
+    100,
+    1.4,
+    12
+   ],
+   "seed": 70341,
+   "seconds": 4.767929398999513,
+   "openings": [
+    [
+     6,
+     2
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     9,
+     8
+    ],
+    [
+     7,
+     10
+    ],
+    [
+     2,
+     8
+    ],
+    [
+     7,
+     7
+    ],
+    [
+     8,
+     7
+    ],
+    [
+     4,
+     9
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     8,
+     10
+    ]
+   ]
+  },
+  {
+   "a": "Greedy [final]",
+   "b": "PV MCTS 50 c=1.5 [final]",
+   "games": 20,
+   "wins_a": 1,
+   "win_rate_a": 0.05,
+   "wilson_low": 0.008881219432873136,
+   "wilson_high": 0.23613589351256675,
+   "binom_p": 4.00543212890625e-05,
+   "seconds_per_move_a": 0.002118203320339518,
+   "seconds_per_move_b": 0.10986300185284323,
+   "games_log": [
+    {
+     "a_black": true,
+     "winner": 2,
+     "a_won": false,
+     "opening": [
+      6,
+      2
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 1,
+     "a_won": false,
+     "opening": [
+      6,
+      2
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 2,
+     "a_won": false,
+     "opening": [
+      0,
+      1
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 1,
+     "a_won": false,
+     "opening": [
+      0,
+      1
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 2,
+     "a_won": false,
+     "opening": [
+      9,
+      8
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 1,
+     "a_won": false,
+     "opening": [
+      9,
+      8
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 2,
+     "a_won": false,
+     "opening": [
+      7,
+      10
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 2,
+     "a_won": true,
+     "opening": [
+      7,
+      10
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 2,
+     "a_won": false,
+     "opening": [
+      2,
+      8
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 1,
+     "a_won": false,
+     "opening": [
+      2,
+      8
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 2,
+     "a_won": false,
+     "opening": [
+      7,
+      7
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 1,
+     "a_won": false,
+     "opening": [
+      7,
+      7
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 2,
+     "a_won": false,
+     "opening": [
+      8,
+      7
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 1,
+     "a_won": false,
+     "opening": [
+      8,
+      7
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 2,
+     "a_won": false,
+     "opening": [
+      4,
+      9
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 1,
+     "a_won": false,
+     "opening": [
+      4,
+      9
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 2,
+     "a_won": false,
+     "opening": [
+      2,
+      2
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 1,
+     "a_won": false,
+     "opening": [
+      2,
+      2
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 2,
+     "a_won": false,
+     "opening": [
+      8,
+      10
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 1,
+     "a_won": false,
+     "opening": [
+      8,
+      10
+     ]
+    }
+   ],
+   "a_spec": [
+    "greedy",
+    "/home/claude/darthkolli145/fixed/checkpoints/final.pt"
+   ],
+   "b_spec": [
+    "pv",
+    "/home/claude/darthkolli145/fixed/checkpoints/final.pt",
+    50,
+    1.5
+   ],
+   "seed": 70372,
+   "seconds": 29.66451564900035,
+   "openings": [
+    [
+     6,
+     2
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     9,
+     8
+    ],
+    [
+     7,
+     10
+    ],
+    [
+     2,
+     8
+    ],
+    [
+     7,
+     7
+    ],
+    [
+     8,
+     7
+    ],
+    [
+     4,
+     9
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     8,
+     10
+    ]
+   ]
+  },
+  {
+   "a": "Greedy [imitation]",
+   "b": "PV MCTS 50 c=1.5 [final]",
+   "games": 20,
+   "wins_a": 0,
+   "win_rate_a": 0.0,
+   "wilson_low": 0.0,
+   "wilson_high": 0.16113012549493322,
+   "binom_p": 1.9073486328125e-06,
+   "seconds_per_move_a": 0.0024448288838235565,
+   "seconds_per_move_b": 0.11508950153059534,
+   "games_log": [
+    {
+     "a_black": true,
+     "winner": 2,
+     "a_won": false,
+     "opening": [
+      6,
+      2
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 1,
+     "a_won": false,
+     "opening": [
+      6,
+      2
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 2,
+     "a_won": false,
+     "opening": [
+      0,
+      1
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 1,
+     "a_won": false,
+     "opening": [
+      0,
+      1
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 2,
+     "a_won": false,
+     "opening": [
+      9,
+      8
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 1,
+     "a_won": false,
+     "opening": [
+      9,
+      8
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 2,
+     "a_won": false,
+     "opening": [
+      7,
+      10
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 1,
+     "a_won": false,
+     "opening": [
+      7,
+      10
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 2,
+     "a_won": false,
+     "opening": [
+      2,
+      8
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 1,
+     "a_won": false,
+     "opening": [
+      2,
+      8
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 2,
+     "a_won": false,
+     "opening": [
+      7,
+      7
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 1,
+     "a_won": false,
+     "opening": [
+      7,
+      7
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 2,
+     "a_won": false,
+     "opening": [
+      8,
+      7
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 1,
+     "a_won": false,
+     "opening": [
+      8,
+      7
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 2,
+     "a_won": false,
+     "opening": [
+      4,
+      9
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 1,
+     "a_won": false,
+     "opening": [
+      4,
+      9
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 2,
+     "a_won": false,
+     "opening": [
+      2,
+      2
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 1,
+     "a_won": false,
+     "opening": [
+      2,
+      2
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 2,
+     "a_won": false,
+     "opening": [
+      8,
+      10
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 1,
+     "a_won": false,
+     "opening": [
+      8,
+      10
+     ]
+    }
+   ],
+   "a_spec": [
+    "greedy",
+    "/home/claude/darthkolli145/fixed/checkpoints/imitation.pt"
+   ],
+   "b_spec": [
+    "pv",
+    "/home/claude/darthkolli145/fixed/checkpoints/final.pt",
+    50,
+    1.5
+   ],
+   "seed": 70403,
+   "seconds": 34.54025888900014,
+   "openings": [
+    [
+     6,
+     2
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     9,
+     8
+    ],
+    [
+     7,
+     10
+    ],
+    [
+     2,
+     8
+    ],
+    [
+     7,
+     7
+    ],
+    [
+     8,
+     7
+    ],
+    [
+     4,
+     9
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     8,
+     10
+    ]
+   ]
+  },
+  {
+   "a": "Greedy [imitation]",
+   "b": "Greedy [final]",
+   "games": 20,
+   "wins_a": 7,
+   "win_rate_a": 0.35,
+   "wilson_low": 0.18118954786794464,
+   "wilson_high": 0.5671494897805354,
+   "binom_p": 0.26317596435546875,
+   "seconds_per_move_a": 0.00207748735017699,
+   "seconds_per_move_b": 0.0020951759411860513,
+   "games_log": [
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      6,
+      2
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 1,
+     "a_won": false,
+     "opening": [
+      6,
+      2
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 2,
+     "a_won": false,
+     "opening": [
+      0,
+      1
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 2,
+     "a_won": true,
+     "opening": [
+      0,
+      1
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 2,
+     "a_won": false,
+     "opening": [
+      9,
+      8
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 1,
+     "a_won": false,
+     "opening": [
+      9,
+      8
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      7,
+      10
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 1,
+     "a_won": false,
+     "opening": [
+      7,
+      10
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      2,
+      8
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 1,
+     "a_won": false,
+     "opening": [
+      2,
+      8
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      7,
+      7
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 1,
+     "a_won": false,
+     "opening": [
+      7,
+      7
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 2,
+     "a_won": false,
+     "opening": [
+      8,
+      7
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 1,
+     "a_won": false,
+     "opening": [
+      8,
+      7
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 2,
+     "a_won": false,
+     "opening": [
+      4,
+      9
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 1,
+     "a_won": false,
+     "opening": [
+      4,
+      9
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      2,
+      2
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 1,
+     "a_won": false,
+     "opening": [
+      2,
+      2
+     ]
+    },
+    {
+     "a_black": true,
+     "winner": 1,
+     "a_won": true,
+     "opening": [
+      8,
+      10
+     ]
+    },
+    {
+     "a_black": false,
+     "winner": 1,
+     "a_won": false,
+     "opening": [
+      8,
+      10
+     ]
+    }
+   ],
+   "a_spec": [
+    "greedy",
+    "/home/claude/darthkolli145/fixed/checkpoints/imitation.pt"
+   ],
+   "b_spec": [
+    "greedy",
+    "/home/claude/darthkolli145/fixed/checkpoints/final.pt"
+   ],
+   "seed": 70434,
+   "seconds": 1.4220384840000406,
+   "openings": [
+    [
+     6,
+     2
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     9,
+     8
+    ],
+    [
+     7,
+     10
+    ],
+    [
+     2,
+     8
+    ],
+    [
+     7,
+     7
+    ],
+    [
+     8,
+     7
+    ],
+    [
+     4,
+     9
+    ],
+    [
+     2,
+     2
+    ],
+    [
+     8,
+     10
+    ]
+   ]
+  }
+ ],
+ "elo": {
+  "ratings": {
+   "Alpha beta d2": 837.6809953099947,
+   "Greedy [final]": 614.897207568062,
+   "Greedy [imitation]": 443.9063437614777,
+   "PV MCTS 50 c=1.5 [final]": 924.8471814169828,
+   "Random": 0.0,
+   "UCT 100 c=1.4": 462.68869217988794
+  },
+  "anchor": "Random",
+  "success": true,
+  "prior": "independent N(0, 400^2) on every rating, with the anchor fixed at 0",
+  "note": "Unregularized maximum likelihood is unbounded when an agent wins every game, so ratings use this prior."
+ },
+ "elo_ci": {
+  "Alpha beta d2": [
+   756.2818862555035,
+   967.3980311550152
+  ],
+  "Greedy [final]": [
+   543.5437434723696,
+   699.5583488103887
+  ],
+  "Greedy [imitation]": [
+   384.4681981093402,
+   511.2962702713158
+  ],
+  "PV MCTS 50 c=1.5 [final]": [
+   856.7053323535222,
+   1037.3733511721607
+  ],
+  "Random": [
+   0.0,
+   0.0
+  ],
+  "UCT 100 c=1.4": [
+   401.3700839684906,
+   511.69093140468
+  ]
+ },
+ "equal_time": {
+  "a": "PV MCTS 50 c=1.5 [final]",
+  "b": "UCT 900 c=1.4",
+  "games": 20,
+  "wins_a": 10,
+  "win_rate_a": 0.5,
+  "wilson_low": 0.2992949144298199,
+  "wilson_high": 0.7007050855701801,
+  "binom_p": 1.0,
+  "seconds_per_move_a": 0.11297688769934146,
+  "seconds_per_move_b": 0.11272409335949715,
+  "games_log": [
+   {
+    "a_black": true,
+    "winner": 2,
+    "a_won": false,
+    "opening": [
+     6,
+     2
+    ]
+   },
+   {
+    "a_black": false,
+    "winner": 1,
+    "a_won": false,
+    "opening": [
+     6,
+     2
+    ]
+   },
+   {
+    "a_black": true,
+    "winner": 2,
+    "a_won": false,
+    "opening": [
+     0,
+     1
+    ]
+   },
+   {
+    "a_black": false,
+    "winner": 2,
+    "a_won": true,
+    "opening": [
+     0,
+     1
+    ]
+   },
+   {
+    "a_black": true,
+    "winner": 1,
+    "a_won": true,
+    "opening": [
+     9,
+     8
+    ]
+   },
+   {
+    "a_black": false,
+    "winner": 1,
+    "a_won": false,
+    "opening": [
+     9,
+     8
+    ]
+   },
+   {
+    "a_black": true,
+    "winner": 2,
+    "a_won": false,
+    "opening": [
+     7,
+     10
+    ]
+   },
+   {
+    "a_black": false,
+    "winner": 1,
+    "a_won": false,
+    "opening": [
+     7,
+     10
+    ]
+   },
+   {
+    "a_black": true,
+    "winner": 1,
+    "a_won": true,
+    "opening": [
+     2,
+     8
+    ]
+   },
+   {
+    "a_black": false,
+    "winner": 2,
+    "a_won": true,
+    "opening": [
+     2,
+     8
+    ]
+   },
+   {
+    "a_black": true,
+    "winner": 1,
+    "a_won": true,
+    "opening": [
+     7,
+     7
+    ]
+   },
+   {
+    "a_black": false,
+    "winner": 2,
+    "a_won": true,
+    "opening": [
+     7,
+     7
+    ]
+   },
+   {
+    "a_black": true,
+    "winner": 1,
+    "a_won": true,
+    "opening": [
+     8,
+     7
+    ]
+   },
+   {
+    "a_black": false,
+    "winner": 1,
+    "a_won": false,
+    "opening": [
+     8,
+     7
+    ]
+   },
+   {
+    "a_black": true,
+    "winner": 1,
+    "a_won": true,
+    "opening": [
+     4,
+     9
+    ]
+   },
+   {
+    "a_black": false,
+    "winner": 1,
+    "a_won": false,
+    "opening": [
+     4,
+     9
+    ]
+   },
+   {
+    "a_black": true,
+    "winner": 2,
+    "a_won": false,
+    "opening": [
+     2,
+     2
+    ]
+   },
+   {
+    "a_black": false,
+    "winner": 2,
+    "a_won": true,
+    "opening": [
+     2,
+     2
+    ]
+   },
+   {
+    "a_black": true,
+    "winner": 2,
+    "a_won": false,
+    "opening": [
+     8,
+     10
+    ]
+   },
+   {
+    "a_black": false,
+    "winner": 2,
+    "a_won": true,
+    "opening": [
+     8,
+     10
+    ]
+   }
+  ],
+  "a_spec": [
+   "pv",
+   "/home/claude/darthkolli145/fixed/checkpoints/final.pt",
+   50,
+   1.5
+  ],
+  "b_spec": [
+   "uct",
+   900,
+   1.4,
+   12
+  ],
+  "seed": 80000,
+  "seconds": 69.23554429400065,
+  "openings": [
+   [
+    6,
+    2
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    9,
+    8
+   ],
+   [
+    7,
+    10
+   ],
+   [
+    2,
+    8
+   ],
+   [
+    7,
+    7
+   ],
+   [
+    8,
+    7
+   ],
+   [
+    4,
+    9
+   ],
+   [
+    2,
+    2
+   ],
+   [
+    8,
+    10
+   ]
+  ],
+  "pv_sims": 50,
+  "uct_sims": 900,
+  "pv_calibration_ms": 118.83205851607697,
+  "uct_ms_per_sim_calibration": 0.1328161973268351
+ },
+ "seconds": 172.0
+}
