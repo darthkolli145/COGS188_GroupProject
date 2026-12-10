@@ -2,7 +2,7 @@
 
 COGS 188 final project by Anshul Kolli, Brycen Martin and Cameron Chen.
 
-We compare a random player, alpha beta search with a shortest path evaluation, UCT Monte Carlo tree search with random playouts, and PV MCTS, which guides the search with a policy value network. The network first imitates alpha beta and then improves through self play by Expert Iteration. The full write up is [`FinalProject_YourGroupNameHere.ipynb`](FinalProject_YourGroupNameHere.ipynb), and the plan it follows is [`Proposal_Project_YourGroupNameHere.ipynb`](Proposal_Project_YourGroupNameHere.ipynb).
+We compare a random player, alpha beta search with a shortest path evaluation, UCT Monte Carlo tree search with random playouts, and PV MCTS, which guides the search with a policy value network. The network first imitates alpha beta and then improves through self play by Expert Iteration. The full write up is [`COGS188_Hex_AI_Final_Report.ipynb`](COGS188_Hex_AI_Final_Report.ipynb), and the plan it follows is [`COGS188_Hex_AI_Proposal.ipynb`](COGS188_Hex_AI_Proposal.ipynb).
 
 ## Reproduce
 

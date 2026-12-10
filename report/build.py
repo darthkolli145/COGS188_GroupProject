@@ -1,4 +1,4 @@
-"""Build and execute FinalProject_YourGroupNameHere.ipynb from the report modules.
+"""Build and execute COGS188_Hex_AI_Final_Report.ipynb from the report modules.
 
 Usage: python report/build.py
 """
@@ -33,5 +33,5 @@ nb = nbformat.v4.new_notebook(cells=cells)
 nb.metadata = {"kernelspec": {"display_name": "Python 3", "language": "python", "name": "python3"},
                "language_info": {"name": "python"}}
 ExecutePreprocessor(timeout=600, kernel_name="python3").preprocess(nb, {"metadata": {"path": ROOT}})
-nbformat.write(nb, os.path.join(ROOT, "FinalProject_YourGroupNameHere.ipynb"))
+nbformat.write(nb, os.path.join(ROOT, "COGS188_Hex_AI_Final_Report.ipynb"))
 print("wrote notebook")
